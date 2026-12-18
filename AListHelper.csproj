@@ -1,0 +1,1222 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AListHelper</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>AListHelper.EntryPoint</StartupObject>
+    <UseWPF>True</UseWPF>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="web.index.html" />
+    <None Remove="web.VERSION" />
+    <None Remove="web.assets.2fa-De141i9I.js" />
+    <None Remove="web.assets.2fa-legacy-BsL85pTT.js" />
+    <None Remove="web.assets.About-CIxSymLd.js" />
+    <None Remove="web.assets.About-legacy-CY7faNJs.js" />
+    <None Remove="web.assets.AddOrEdit-2Rx9syqT.js" />
+    <None Remove="web.assets.AddOrEdit-Boycf8ih.js" />
+    <None Remove="web.assets.AddOrEdit-BsEaE1zq.js" />
+    <None Remove="web.assets.AddOrEdit-CfSh1pVW.js" />
+    <None Remove="web.assets.AddOrEdit-legacy-CCZ_QQqR.js" />
+    <None Remove="web.assets.AddOrEdit-legacy-CvIu5qIY.js" />
+    <None Remove="web.assets.AddOrEdit-legacy-D4aRmyEC.js" />
+    <None Remove="web.assets.AddOrEdit-legacy-DwkzoYia.js" />
+    <None Remove="web.assets.AddPlugin-BX1tabqo.js" />
+    <None Remove="web.assets.AddPlugin-legacy-DLtxMiJP.js" />
+    <None Remove="web.assets.aliyun_video-BfvyFuMJ.js" />
+    <None Remove="web.assets.aliyun_video-legacy-EfO_ypMM.js" />
+    <None Remove="web.assets.ar-SA-DqN8mogk.js" />
+    <None Remove="web.assets.ar-SA-legacy-BgZJ506d.js" />
+    <None Remove="web.assets.archive-Cf7NBfUZ.js" />
+    <None Remove="web.assets.archive-legacy-D3ACtO5N.js" />
+    <None Remove="web.assets.artplayer-CFX5nSme.js" />
+    <None Remove="web.assets.artplayer-Cs9jAA1n.js" />
+    <None Remove="web.assets.artplayer-ik9146Me.css" />
+    <None Remove="web.assets.artplayer-legacy-DiyKTp83.js" />
+    <None Remove="web.assets.artplayer-legacy-_GnIsEMj.js" />
+    <None Remove="web.assets.asciinema-CYlfL0EL.js" />
+    <None Remove="web.assets.asciinema-legacy-Dh1oiiUZ.js" />
+    <None Remove="web.assets.asciinema-MRIDDBHO.css" />
+    <None Remove="web.assets.audio-BrdMqA2-.js" />
+    <None Remove="web.assets.audio-C88ImxMp.css" />
+    <None Remove="web.assets.audio-legacy-OkCXi09F.js" />
+    <None Remove="web.assets.backup-restore-legacy-BkWXrfVs.js" />
+    <None Remove="web.assets.backup-restore-rZ4sWryv.js" />
+    <None Remove="web.assets.bn-BD-DMyproVk.js" />
+    <None Remove="web.assets.bn-BD-legacy-C1vRwK2m.js" />
+    <None Remove="web.assets.BookLibrary-JDEO8n73.js" />
+    <None Remove="web.assets.BookLibrary-legacy-CSVbwT36.js" />
+    <None Remove="web.assets.browser-BKLM0ThC-BCLQGPD6-K7viyWXg.js" />
+    <None Remove="web.assets.browser-BKLM0ThC-BCLQGPD6-legacy-C6z3hjXg.js" />
+    <None Remove="web.assets.cg-Clc4E-xH.js" />
+    <None Remove="web.assets.cg-legacy-C5kza5lT.js" />
+    <None Remove="web.assets.Common-DJztyPC3.js" />
+    <None Remove="web.assets.Common-legacy-BfVLth6V.js" />
+    <None Remove="web.assets.components-CrPn0r4b.js" />
+    <None Remove="web.assets.components-CvTlA6jk.css" />
+    <None Remove="web.assets.components-legacy-D7zKeu5d.js" />
+    <None Remove="web.assets.ConfigPlugin-Drh6LdDp.js" />
+    <None Remove="web.assets.ConfigPlugin-legacy-D-7Kz1Pv.js" />
+    <None Remove="web.assets.Copy-Dvp-Ovit.js" />
+    <None Remove="web.assets.Copy-legacy-BrWfF7Jq.js" />
+    <None Remove="web.assets.crypto-js-BW6BuKCF.js" />
+    <None Remove="web.assets.crypto-js-legacy-CrlDICmh.js" />
+    <None Remove="web.assets.da-DK-legacy-D8f1z1K8.js" />
+    <None Remove="web.assets.da-DK-WxeVR26j.js" />
+    <None Remove="web.assets.de-DE-CjaYW9K9.js" />
+    <None Remove="web.assets.de-DE-legacy-3C5kPqLA.js" />
+    <None Remove="web.assets.Decompress-BmXZF0Ri.js" />
+    <None Remove="web.assets.Decompress-legacy-Cg2JNsRx.js" />
+    <None Remove="web.assets.DeletePopover-BH-WTZ5o.js" />
+    <None Remove="web.assets.DeletePopover-legacy-BDd4WFL6.js" />
+    <None Remove="web.assets.direct-engine-DVLMOJWp-CDn4SEA5.js" />
+    <None Remove="web.assets.direct-engine-DVLMOJWp-legacy-xW7tAyDS.js" />
+    <None Remove="web.assets.doc-BaEtl25u.js" />
+    <None Remove="web.assets.doc-legacy-B88hW6z8.js" />
+    <None Remove="web.assets.download-Cipqbiwk.js" />
+    <None Remove="web.assets.download-legacy-dQHjyFmU.js" />
+    <None Remove="web.assets.en-Cb1udzIe.js" />
+    <None Remove="web.assets.en-legacy-BQtTlzox.js" />
+    <None Remove="web.assets.entry-B8dK-SZU.js" />
+    <None Remove="web.assets.entry-BCWu9CWc.js" />
+    <None Remove="web.assets.entry-BF-przoA.js" />
+    <None Remove="web.assets.entry-BMXQi4nj.js" />
+    <None Remove="web.assets.entry-Bpe2g6NB.js" />
+    <None Remove="web.assets.entry-BviCCWlL.js" />
+    <None Remove="web.assets.entry-C-nZBWlj.js" />
+    <None Remove="web.assets.entry-C15x657i.js" />
+    <None Remove="web.assets.entry-C1ca3zsT.js" />
+    <None Remove="web.assets.entry-CC194E4t.js" />
+    <None Remove="web.assets.entry-CCNlvDyW.js" />
+    <None Remove="web.assets.entry-CrtOVFgF.js" />
+    <None Remove="web.assets.entry-Csfq35vk.js" />
+    <None Remove="web.assets.entry-CvrJk3Bk.js" />
+    <None Remove="web.assets.entry-D6LFblI0.js" />
+    <None Remove="web.assets.entry-DKBHF_y5.js" />
+    <None Remove="web.assets.entry-Dkwaz6WA.js" />
+    <None Remove="web.assets.entry-DO9TKUpo.js" />
+    <None Remove="web.assets.entry-fAHE2cch.js" />
+    <None Remove="web.assets.entry-ke02qtMN.js" />
+    <None Remove="web.assets.entry-legacy-anBn7AiC.js" />
+    <None Remove="web.assets.entry-legacy-B44i5ZUr.js" />
+    <None Remove="web.assets.entry-legacy-BeDijpeA.js" />
+    <None Remove="web.assets.entry-legacy-Bkl7XAXL.js" />
+    <None Remove="web.assets.entry-legacy-BLo2lkoi.js" />
+    <None Remove="web.assets.entry-legacy-BUUsIUUq.js" />
+    <None Remove="web.assets.entry-legacy-C9v0p6XD.js" />
+    <None Remove="web.assets.entry-legacy-CBVPKpt1.js" />
+    <None Remove="web.assets.entry-legacy-CE45S3uF.js" />
+    <None Remove="web.assets.entry-legacy-CNHUJLf6.js" />
+    <None Remove="web.assets.entry-legacy-CtjrJann.js" />
+    <None Remove="web.assets.entry-legacy-Cyg9LCdf.js" />
+    <None Remove="web.assets.entry-legacy-D-84AnJ3.js" />
+    <None Remove="web.assets.entry-legacy-DG98zewm.js" />
+    <None Remove="web.assets.entry-legacy-Dju_VR2S.js" />
+    <None Remove="web.assets.entry-legacy-Dkxe9Ngf.js" />
+    <None Remove="web.assets.entry-legacy-DLWbzUGl.js" />
+    <None Remove="web.assets.entry-legacy-Dq3OO_zc.js" />
+    <None Remove="web.assets.entry-legacy-Ds4wTtxT.js" />
+    <None Remove="web.assets.entry-legacy-DTEbGwfJ.js" />
+    <None Remove="web.assets.entry-legacy-DZwQ-kzP.js" />
+    <None Remove="web.assets.entry-legacy-gunmWHDw.js" />
+    <None Remove="web.assets.entry-legacy-OYxP5-Sg.js" />
+    <None Remove="web.assets.entry-NGUaWV5v.js" />
+    <None Remove="web.assets.entry-x2x1ahbj.js" />
+    <None Remove="web.assets.entry-xG-ZHI-J.js" />
+    <None Remove="web.assets.es-ES-CYoaqizM.js" />
+    <None Remove="web.assets.es-ES-legacy-CIrReLJ9.js" />
+    <None Remove="web.assets.fa-BbQengPI.js" />
+    <None Remove="web.assets.fa-legacy-D7LkyTDL.js" />
+    <None Remove="web.assets.fi-DlOPVCZw.js" />
+    <None Remove="web.assets.fi-legacy-AiUM4hMR.js" />
+    <None Remove="web.assets.File-DazmszLv.js" />
+    <None Remove="web.assets.File-legacy-CrXucVdk.js" />
+    <None Remove="web.assets.flash-BEkS9Snd.js" />
+    <None Remove="web.assets.flash-legacy-DDtQeIh9.js" />
+    <None Remove="web.assets.Folder-BaZd8M-B.css" />
+    <None Remove="web.assets.Folder-BtI9iBQv.js" />
+    <None Remove="web.assets.Folder-legacy-C4b5UXYb.js" />
+    <None Remove="web.assets.fr-FR-BZ82_NTj.js" />
+    <None Remove="web.assets.fr-FR-legacy-CNyeTGfV.js" />
+    <None Remove="web.assets.Grid-Ds-vV3B2.js" />
+    <None Remove="web.assets.Grid-legacy-DCJI79Y8.js" />
+    <None Remove="web.assets.GridItem-CO8qoX8K.js" />
+    <None Remove="web.assets.GridItem-legacy-DCZ_S5xO.js" />
+    <None Remove="web.assets.helper-B7VVuwlr.js" />
+    <None Remove="web.assets.helper-DnZpKap1.js" />
+    <None Remove="web.assets.helper-legacy-CnTFEwqx.js" />
+    <None Remove="web.assets.helper-legacy-CSBAnmo8.js" />
+    <None Remove="web.assets.hi-IN-7trvzeDT.js" />
+    <None Remove="web.assets.hi-IN-legacy-DHNbmgFy.js" />
+    <None Remove="web.assets.hi-legacy-DD4BQcuu.js" />
+    <None Remove="web.assets.hi-ZI1rbtEr.js" />
+    <None Remove="web.assets.hls-BLxUipwp.js" />
+    <None Remove="web.assets.hls-legacy-BboJoq4T.js" />
+    <None Remove="web.assets.html-legacy-DslxRfL3.js" />
+    <None Remove="web.assets.html-_M99DWOK.js" />
+    <None Remove="web.assets.id-ID-BSAWuO5o.js" />
+    <None Remove="web.assets.id-ID-legacy-Bfa4OCgl.js" />
+    <None Remove="web.assets.im-CKptI83P.js" />
+    <None Remove="web.assets.im-legacy-DjblffLX.js" />
+    <None Remove="web.assets.image-BW-be3DX.js" />
+    <None Remove="web.assets.image-legacy-DQBgAtXI.js" />
+    <None Remove="web.assets.ImageLibrary-BHC5NSDJ.js" />
+    <None Remove="web.assets.ImageLibrary-legacy-CsKA7e5Z.js" />
+    <None Remove="web.assets.Images-legacy-Do9rZ97N.js" />
+    <None Remove="web.assets.Images-POWIWJRu.js" />
+    <None Remove="web.assets.ImageWithError-DdKD00vT.js" />
+    <None Remove="web.assets.ImageWithError-legacy-CIf5KvLc.js" />
+    <None Remove="web.assets.index-C0c7hR9q.js" />
+    <None Remove="web.assets.index-CEjh6L5N.css" />
+    <None Remove="web.assets.index-legacy-CSIaS1TP.js" />
+    <None Remove="web.assets.index_page-CUUc-xi9.js" />
+    <None Remove="web.assets.index_page-legacy-YHY8DA69.js" />
+    <None Remove="web.assets.info-legacy-BMCNPGys.js" />
+    <None Remove="web.assets.info-xk5AfkQP.js" />
+    <None Remove="web.assets.init-BYflJ4-6.js" />
+    <None Remove="web.assets.init-legacy-C758Nt9w.js" />
+    <None Remove="web.assets.ipa-DUjqDIIq.js" />
+    <None Remove="web.assets.ipa-legacy-Dir1TV4u.js" />
+    <None Remove="web.assets.it-IT-iloEuPR-.js" />
+    <None Remove="web.assets.it-IT-legacy-G3ZIifWq.js" />
+    <None Remove="web.assets.item_type-DTl7DGM_.js" />
+    <None Remove="web.assets.item_type-legacy-BjW7l3Pn.js" />
+    <None Remove="web.assets.ja-JP-as8hZ_Qv.js" />
+    <None Remove="web.assets.ja-JP-legacy-CIwskGb3.js" />
+    <None Remove="web.assets.ko-KR-Bp3d7kcF.js" />
+    <None Remove="web.assets.ko-KR-legacy-Dvgeoqjg.js" />
+    <None Remove="web.assets.Layout-Cx0u9Mxs.js" />
+    <None Remove="web.assets.Layout-legacy-CIerZFRQ.js" />
+    <None Remove="web.assets.lg-B0dIV2BS.svg" />
+    <None Remove="web.assets.lg-CosQH4Cu.woff" />
+    <None Remove="web.assets.lg-oyjwlqP2.ttf" />
+    <None Remove="web.assets.lib-CWiDVcyh.js" />
+    <None Remove="web.assets.lib-dRbAPDIo.js" />
+    <None Remove="web.assets.lib-legacy-D389x2d_.js" />
+    <None Remove="web.assets.lib-legacy-EjtR_uUD.js" />
+    <None Remove="web.assets.List-B0glHAP0.js" />
+    <None Remove="web.assets.List-legacy-CLLBCBvX.js" />
+    <None Remove="web.assets.loading-BZOHaeKn.gif" />
+    <None Remove="web.assets.login-CRvqbv3T.js" />
+    <None Remove="web.assets.login-legacy-DRNxBkBe.js" />
+    <None Remove="web.assets.LoginBg-D5u3bd4R.js" />
+    <None Remove="web.assets.LoginBg-legacy-f_M5K9Aa.js" />
+    <None Remove="web.assets.manage-DjP0j4Iu.js" />
+    <None Remove="web.assets.manage-legacy-M9PS48ni.js" />
+    <None Remove="web.assets.markdown-legacy-w5o1cB9p.js" />
+    <None Remove="web.assets.markdown-LqsNj94A.js" />
+    <None Remove="web.assets.markdown_with_word_wrap-fNZvbFeE.js" />
+    <None Remove="web.assets.markdown_with_word_wrap-legacy-DqnhLofZ.js" />
+    <None Remove="web.assets.MediaBrowser-DEIymSFk.js" />
+    <None Remove="web.assets.MediaBrowser-legacy-CDgsXBAz.js" />
+    <None Remove="web.assets.mediabunny-ac3-DNwCQGWU.js" />
+    <None Remove="web.assets.mediabunny-ac3-legacy-DsUS2NjC.js" />
+    <None Remove="web.assets.MediaItemDetail-BXn1f0hM.js" />
+    <None Remove="web.assets.MediaItemDetail-legacy-BVu-zaVv.js" />
+    <None Remove="web.assets.MediaManage-Co7XuPMl.js" />
+    <None Remove="web.assets.MediaManage-legacy-xfd9FvRJ.js" />
+    <None Remove="web.assets.MediaPlayButton-C-g9O4WI.js" />
+    <None Remove="web.assets.MediaPlayButton-legacy-DGN6GOzy.js" />
+    <None Remove="web.assets.MediaScrapePage-legacy-C7J85W5-.js" />
+    <None Remove="web.assets.MediaScrapePage-OCrwbsYH.js" />
+    <None Remove="web.assets.MediaSettingsPage-C71TNj_1.js" />
+    <None Remove="web.assets.MediaSettingsPage-legacy-Br9q_Non.js" />
+    <None Remove="web.assets.MediaStrmPage-D63GdfAL.js" />
+    <None Remove="web.assets.MediaStrmPage-legacy-FJprCSUx.js" />
+    <None Remove="web.assets.media_api-CWvF4HdX.js" />
+    <None Remove="web.assets.media_api-legacy-Bt6D6bWj.js" />
+    <None Remove="web.assets.media_cover-C_Q7Os5M.js" />
+    <None Remove="web.assets.media_cover-legacy-RZtscPuf.js" />
+    <None Remove="web.assets.Messenger-legacy-B-VoXORM.js" />
+    <None Remove="web.assets.Messenger-urYO63Dk.js" />
+    <None Remove="web.assets.Metas-CHGVr-cw.js" />
+    <None Remove="web.assets.Metas-legacy-D1kGhpbF.js" />
+    <None Remove="web.assets.micromark-factory-space-C61DdfyV.js" />
+    <None Remove="web.assets.micromark-factory-space-legacy-B8lmUSW5.js" />
+    <None Remove="web.assets.Move-D6F5UsfI.js" />
+    <None Remove="web.assets.Move-legacy-BFvddwq0.js" />
+    <None Remove="web.assets.MusicLibrary-BLjuQrwU.js" />
+    <None Remove="web.assets.MusicLibrary-legacy-lGcIUKki.js" />
+    <None Remove="web.assets.nl-NL-Cv7EKLEv.js" />
+    <None Remove="web.assets.nl-NL-legacy-cuyLpHBB.js" />
+    <None Remove="web.assets.no-NO-CBUES-Bh.js" />
+    <None Remove="web.assets.no-NO-legacy-vhMQU_HN.js" />
+    <None Remove="web.assets.offline_download-26QL3LNH.js" />
+    <None Remove="web.assets.offline_download-legacy-D4CUQlzt.js" />
+    <None Remove="web.assets.open-with-Dr6DSVSk.js" />
+    <None Remove="web.assets.open-with-legacy-BTK1iunz.js" />
+    <None Remove="web.assets.OpenWithPlayer-0yKz-SxK.js" />
+    <None Remove="web.assets.OpenWithPlayer-legacy-B0vnlQZI.js" />
+    <None Remove="web.assets.Other-CheddWi_.js" />
+    <None Remove="web.assets.Other-legacy-BcdnXIvv.js" />
+    <None Remove="web.assets.PackageDownload-bK7uIDC8.js" />
+    <None Remove="web.assets.PackageDownload-legacy-DTLcJHNy.js" />
+    <None Remove="web.assets.Paginator-d2CQSr_e.js" />
+    <None Remove="web.assets.Paginator-legacy-CF1dRJcg.js" />
+    <None Remove="web.assets.Password-BqCsXaUe.js" />
+    <None Remove="web.assets.Password-legacy-BouuM8e7.js" />
+    <None Remove="web.assets.pdf-legacy-CRZ8ypJy.js" />
+    <None Remove="web.assets.pdf-yGAlt4ea.js" />
+    <None Remove="web.assets.pdfium-BJ2Yip8Q.wasm" />
+    <None Remove="web.assets.pdfium-DirGqPOJ.js" />
+    <None Remove="web.assets.pdfium-legacy-C5zMqbyb.js" />
+    <None Remove="web.assets.player-CJOsuBzL.js" />
+    <None Remove="web.assets.player-legacy-1dWLXbKj.js" />
+    <None Remove="web.assets.plist-legacy-CHecTDAx.js" />
+    <None Remove="web.assets.plist-SC8q31w-.js" />
+    <None Remove="web.assets.plugins-DQPwNUiP.js" />
+    <None Remove="web.assets.plugins-legacy-Bo7E3TDu.js" />
+    <None Remove="web.assets.polyfills-legacy-DyvamB6a.js" />
+    <None Remove="web.assets.ppt-BPMKlOOm.js" />
+    <None Remove="web.assets.ppt-legacy-DIaLcWph.js" />
+    <None Remove="web.assets.preload-helper-BQHXVBWl.js" />
+    <None Remove="web.assets.preload-helper-legacy-Cz4LJ9k0.js" />
+    <None Remove="web.assets.previews-legacy-5T2pIx9Z.js" />
+    <None Remove="web.assets.previews-t00UdLs7.js" />
+    <None Remove="web.assets.Profile-BXMwt8zo.js" />
+    <None Remove="web.assets.Profile-legacy-D-ccb6Mr.js" />
+    <None Remove="web.assets.pt-PT-Bg3KTL8s.js" />
+    <None Remove="web.assets.pt-PT-legacy-DX3DTZzc.js" />
+    <None Remove="web.assets.PublicKeys-DRDjJTUW.js" />
+    <None Remove="web.assets.PublicKeys-legacy-hY86mthV.js" />
+    <None Remove="web.assets.rehype-katex-DAd9QR8o.js" />
+    <None Remove="web.assets.rehype-katex-legacy-CmhU2PZm.js" />
+    <None Remove="web.assets.remark-math-CrH6jL1K.js" />
+    <None Remove="web.assets.remark-math-legacy-Bnng9ZKm.js" />
+    <None Remove="web.assets.ResponsiveGrid-Do8w5NkE.js" />
+    <None Remove="web.assets.ResponsiveGrid-legacy-BV9_xVMO.js" />
+    <None Remove="web.assets.ri-BGOGkVtw.js" />
+    <None Remove="web.assets.ri-legacy-BiAwAEuL.js" />
+    <None Remove="web.assets.rolldown-runtime-COiEfhsA.js" />
+    <None Remove="web.assets.rolldown-runtime-legacy-C3AR840j.js" />
+    <None Remove="web.assets.ru-RU-BlydlDlB.js" />
+    <None Remove="web.assets.ru-RU-legacy-CEcQThm9.js" />
+    <None Remove="web.assets.S3-D51Fcc9z.js" />
+    <None Remove="web.assets.S3-legacy-CQ782hwb.js" />
+    <None Remove="web.assets.Seed-CbkxYaKq.js" />
+    <None Remove="web.assets.Seed-DFUKJHtN.js" />
+    <None Remove="web.assets.Seed-legacy-CiRPRwAT.js" />
+    <None Remove="web.assets.Seed-legacy-Dmf-ZEm4.js" />
+    <None Remove="web.assets.SettingItem-hZRv41Ii.js" />
+    <None Remove="web.assets.SettingItem-legacy-CZ3GbaK2.js" />
+    <None Remove="web.assets.Shares-Bok1ozgm.js" />
+    <None Remove="web.assets.Shares-legacy-BrBFAvs4.js" />
+    <None Remove="web.assets.si-6hyjHvIp.js" />
+    <None Remove="web.assets.si-legacy-Cgu6wQmG.js" />
+    <None Remove="web.assets.storage-BJ3hd3EY.js" />
+    <None Remove="web.assets.storage-legacy-CbBDe48f.js" />
+    <None Remove="web.assets.Storages-C5iObMB0.js" />
+    <None Remove="web.assets.Storages-legacy-BnOBLAOL.js" />
+    <None Remove="web.assets.store-BFZZVF2T.js" />
+    <None Remove="web.assets.store-legacy-DxhJyMhP.js" />
+    <None Remove="web.assets.stream-DGDOzXn7.js" />
+    <None Remove="web.assets.stream-legacy-27584yYg.js" />
+    <None Remove="web.assets.style-BRgzLbL9.js" />
+    <None Remove="web.assets.style-legacy-DoOE_yoQ.js" />
+    <None Remove="web.assets.style-Xdg_lEeV.css" />
+    <None Remove="web.assets.sv-SE-DmKopBjB.js" />
+    <None Remove="web.assets.sv-SE-legacy-CE0GCPSm.js" />
+    <None Remove="web.assets.tb-BOpT-CJr.js" />
+    <None Remove="web.assets.tb-legacy-SSHDkT7P.js" />
+    <None Remove="web.assets.test-BFZcgAbq.js" />
+    <None Remove="web.assets.test-legacy-C2WTj7bp.js" />
+    <None Remove="web.assets.text-editor-j1TtpUvw.js" />
+    <None Remove="web.assets.text-editor-legacy-BV6hn7bY.js" />
+    <None Remove="web.assets.th-TH-DpYen5mu.js" />
+    <None Remove="web.assets.th-TH-legacy-DgZZOIwO.js" />
+    <None Remove="web.assets.torrent-BfSxZoz5.js" />
+    <None Remove="web.assets.torrent-legacy-BieNbSPM.js" />
+    <None Remove="web.assets.tr-TR-CBg8rEyR.js" />
+    <None Remove="web.assets.tr-TR-legacy-Bd3qyoMC.js" />
+    <None Remove="web.assets.Upload-B2LXzR95.js" />
+    <None Remove="web.assets.Upload-DvnU0_xC.js" />
+    <None Remove="web.assets.Upload-legacy-Cfg9lqgi.js" />
+    <None Remove="web.assets.Upload-legacy-nPuKS_f2.js" />
+    <None Remove="web.assets.ur-PK-DsrlUl1R.js" />
+    <None Remove="web.assets.ur-PK-legacy-C2dW_aKf.js" />
+    <None Remove="web.assets.url-inBMkvNm.js" />
+    <None Remove="web.assets.url-legacy-CMfsfoHv.js" />
+    <None Remove="web.assets.useMediaRoute-CBcKDd_u.js" />
+    <None Remove="web.assets.useMediaRoute-legacy-DTrXRRv9.js" />
+    <None Remove="web.assets.Users-legacy-Cc0YnR29.js" />
+    <None Remove="web.assets.Users-oVrNdiYH.js" />
+    <None Remove="web.assets.vi-VN-BQmS80Fe.js" />
+    <None Remove="web.assets.vi-VN-legacy-BVUw4gOP.js" />
+    <None Remove="web.assets.video-CBmKP23d.js" />
+    <None Remove="web.assets.video-legacy-D3MS542E.js" />
+    <None Remove="web.assets.video360-BrZXcxD-.css" />
+    <None Remove="web.assets.video360-CCHFmeS6.js" />
+    <None Remove="web.assets.video360-legacy-Cjeg1txF.js" />
+    <None Remove="web.assets.VideoLibrary-BHHS_ErN.js" />
+    <None Remove="web.assets.VideoLibrary-legacy-Cn8AAATm.js" />
+    <None Remove="web.assets.video_box-CuXfMeEc.js" />
+    <None Remove="web.assets.video_box-legacy-BQoU8hvV.js" />
+    <None Remove="web.assets.worker-engine-BCCrxWYm-CYPBUG3t.js" />
+    <None Remove="web.assets.worker-engine-BCCrxWYm-legacy-zwv_PZAo.js" />
+    <None Remove="web.assets.xls-BioBMv80.js" />
+    <None Remove="web.assets.xls-legacy-B0xE-aOg.js" />
+    <None Remove="web.assets.zh-CN-D7L2on4W.js" />
+    <None Remove="web.assets.zh-CN-legacy-DGv5-OsC.js" />
+    <None Remove="web.assets.zh-TW-BKjAsqlH.js" />
+    <None Remove="web.assets.zh-TW-legacy-0YXC1VG9.js" />
+    <None Remove="web.assets.zip_read-DZZotFdm.js" />
+    <None Remove="web.assets.zip_read-legacy-Cbf-7U4W.js" />
+    <None Remove="web.assets.__vite-browser-external-legacy-C9XyZ5Tf.js" />
+    <None Remove="web.assets.__vite-browser-external-wwA6K3d-.js" />
+    <None Remove="web.images.android.webp" />
+    <None Remove="web.images.figplayer.webp" />
+    <None Remove="web.images.fileball.webp" />
+    <None Remove="web.images.iina.webp" />
+    <None Remove="web.images.infuse.webp" />
+    <None Remove="web.images.iPlay.webp" />
+    <None Remove="web.images.mpv.webp" />
+    <None Remove="web.images.mxplayer-pro.webp" />
+    <None Remove="web.images.mxplayer.webp" />
+    <None Remove="web.images.nplayer.webp" />
+    <None Remove="web.images.omniplayer.webp" />
+    <None Remove="web.images.potplayer.webp" />
+    <None Remove="web.images.vivid.webp" />
+    <None Remove="web.images.vlc.webp" />
+    <None Remove="web.static.manifest.json" />
+    <None Remove="web.static.epub.js.viewer.html" />
+    <None Remove="web.static.fonts.SourceHanSansCN-Bold.woff2" />
+    <None Remove="web.static.fonts.TimesNewRoman.ttf" />
+    <None Remove="web.static.katex.katex.min.css" />
+    <None Remove="web.static.katex.fonts.KaTeX_AMS-Regular.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_AMS-Regular.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_AMS-Regular.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Caligraphic-Bold.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Caligraphic-Bold.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Caligraphic-Bold.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Caligraphic-Regular.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Caligraphic-Regular.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Caligraphic-Regular.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Fraktur-Bold.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Fraktur-Bold.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Fraktur-Bold.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Fraktur-Regular.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Fraktur-Regular.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Fraktur-Regular.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Main-Bold.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Main-Bold.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Main-Bold.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Main-BoldItalic.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Main-BoldItalic.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Main-BoldItalic.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Main-Italic.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Main-Italic.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Main-Italic.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Main-Regular.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Main-Regular.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Main-Regular.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Math-BoldItalic.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Math-BoldItalic.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Math-BoldItalic.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Math-Italic.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Math-Italic.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Math-Italic.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_SansSerif-Bold.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_SansSerif-Bold.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_SansSerif-Bold.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_SansSerif-Italic.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_SansSerif-Italic.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_SansSerif-Italic.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_SansSerif-Regular.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_SansSerif-Regular.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_SansSerif-Regular.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Script-Regular.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Script-Regular.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Script-Regular.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Size1-Regular.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Size1-Regular.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Size1-Regular.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Size2-Regular.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Size2-Regular.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Size2-Regular.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Size3-Regular.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Size3-Regular.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Size3-Regular.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Size4-Regular.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Size4-Regular.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Size4-Regular.woff2" />
+    <None Remove="web.static.katex.fonts.KaTeX_Typewriter-Regular.ttf" />
+    <None Remove="web.static.katex.fonts.KaTeX_Typewriter-Regular.woff" />
+    <None Remove="web.static.katex.fonts.KaTeX_Typewriter-Regular.woff2" />
+    <None Remove="web.static.libass-wasm.subtitles-octopus-worker.js" />
+    <None Remove="web.static.libass-wasm.subtitles-octopus-worker.wasm" />
+    <None Remove="web.static.libheif.libheif.js" />
+    <None Remove="web.static.libheif.libheif.wasm" />
+    <None Remove="web.static.mermaid.mermaid.min.js" />
+    <None Remove="web.static.monaco-editor.vs.abap-D-t0cyap.js" />
+    <None Remove="web.static.monaco-editor.vs.apex-CcIm7xu6.js" />
+    <None Remove="web.static.monaco-editor.vs.azcli-BA0tQDCg.js" />
+    <None Remove="web.static.monaco-editor.vs.bat-C397hTD6.js" />
+    <None Remove="web.static.monaco-editor.vs.bicep-DF5aW17k.js" />
+    <None Remove="web.static.monaco-editor.vs.cameligo-plsz8qhj.js" />
+    <None Remove="web.static.monaco-editor.vs.clojure-Y2auQMzK.js" />
+    <None Remove="web.static.monaco-editor.vs.coffee-Bu45yuWE.js" />
+    <None Remove="web.static.monaco-editor.vs.cpp-CkKPQIni.js" />
+    <None Remove="web.static.monaco-editor.vs.csharp-CX28MZyh.js" />
+    <None Remove="web.static.monaco-editor.vs.csp-D8uWnyxW.js" />
+    <None Remove="web.static.monaco-editor.vs.css-CaeNmE3S.js" />
+    <None Remove="web.static.monaco-editor.vs.css.worker-BInK4lsP.js" />
+    <None Remove="web.static.monaco-editor.vs.cssMode-eIUIN_ru.js" />
+    <None Remove="web.static.monaco-editor.vs.cypher-DVThT8BS.js" />
+    <None Remove="web.static.monaco-editor.vs.dart-CmGfCvrO.js" />
+    <None Remove="web.static.monaco-editor.vs.dockerfile-CZqqYdch.js" />
+    <None Remove="web.static.monaco-editor.vs.ecl-30fUercY.js" />
+    <None Remove="web.static.monaco-editor.vs.editor-BdtEMBbM.js" />
+    <None Remove="web.static.monaco-editor.vs.editor.js" />
+    <None Remove="web.static.monaco-editor.vs.editorWorkerHost-B_VpI68A.js" />
+    <None Remove="web.static.monaco-editor.vs.elixir-xjPaIfzF.js" />
+    <None Remove="web.static.monaco-editor.vs.flow9-DqtmStfK.js" />
+    <None Remove="web.static.monaco-editor.vs.freemarker2-B-FhRNBn.js" />
+    <None Remove="web.static.monaco-editor.vs.fsharp-BOMdg4U1.js" />
+    <None Remove="web.static.monaco-editor.vs.go-D_hbi-Jt.js" />
+    <None Remove="web.static.monaco-editor.vs.graphql-CKUU4kLG.js" />
+    <None Remove="web.static.monaco-editor.vs.handlebars-BJBfNnbX.js" />
+    <None Remove="web.static.monaco-editor.vs.hcl-DTaboeZW.js" />
+    <None Remove="web.static.monaco-editor.vs.html-BTio3wpy.js" />
+    <None Remove="web.static.monaco-editor.vs.html.worker-C1TNvQ72.js" />
+    <None Remove="web.static.monaco-editor.vs.htmlMode-aw5QYZo7.js" />
+    <None Remove="web.static.monaco-editor.vs.index-049xrXrp.js" />
+    <None Remove="web.static.monaco-editor.vs.index-DZH_zysX.js" />
+    <None Remove="web.static.monaco-editor.vs.index.js" />
+    <None Remove="web.static.monaco-editor.vs.ini-CsNwO04R.js" />
+    <None Remove="web.static.monaco-editor.vs.initialize-CAIC7-3s.js" />
+    <None Remove="web.static.monaco-editor.vs.java-CI4ZMsH9.js" />
+    <None Remove="web.static.monaco-editor.vs.javascript-B_IYblwB.js" />
+    <None Remove="web.static.monaco-editor.vs.json.worker-Bp7U0-9w.js" />
+    <None Remove="web.static.monaco-editor.vs.jsonMode-w7Q_ZLTt.js" />
+    <None Remove="web.static.monaco-editor.vs.julia-BwzEvaQw.js" />
+    <None Remove="web.static.monaco-editor.vs.kotlin-IUYPiTV8.js" />
+    <None Remove="web.static.monaco-editor.vs.less-C0eDYdqa.js" />
+    <None Remove="web.static.monaco-editor.vs.lexon-iON-Kj97.js" />
+    <None Remove="web.static.monaco-editor.vs.liquid-CXh4HpyA.js" />
+    <None Remove="web.static.monaco-editor.vs.loader.js" />
+    <None Remove="web.static.monaco-editor.vs.lspLanguageFeatures-Cog3rVVE.js" />
+    <None Remove="web.static.monaco-editor.vs.lua-DtygF91M.js" />
+    <None Remove="web.static.monaco-editor.vs.m3-CsR4AuFi.js" />
+    <None Remove="web.static.monaco-editor.vs.main-BEx-Fmlo.js" />
+    <None Remove="web.static.monaco-editor.vs.main-DsK8pnKg.js" />
+    <None Remove="web.static.monaco-editor.vs.markdown-C_rD0bIw.js" />
+    <None Remove="web.static.monaco-editor.vs.mdx-BcFcCtz9.js" />
+    <None Remove="web.static.monaco-editor.vs.mips-CiYP61RB.js" />
+    <None Remove="web.static.monaco-editor.vs.monaco.contribution-BuX2NvO2.js" />
+    <None Remove="web.static.monaco-editor.vs.monaco.contribution-C7tY_xnl.js" />
+    <None Remove="web.static.monaco-editor.vs.monaco.contribution-CY2lwFI8.js" />
+    <None Remove="web.static.monaco-editor.vs.monaco.contribution-D1-wBxcq.js" />
+    <None Remove="web.static.monaco-editor.vs.msdax-C38-sJlp.js" />
+    <None Remove="web.static.monaco-editor.vs.mysql-CdtbpvbG.js" />
+    <None Remove="web.static.monaco-editor.vs.nls.messages-loader.js" />
+    <None Remove="web.static.monaco-editor.vs.objective-c-CntZFaHX.js" />
+    <None Remove="web.static.monaco-editor.vs.pascal-r6kuqfl_.js" />
+    <None Remove="web.static.monaco-editor.vs.pascaligo-BiXoTmXh.js" />
+    <None Remove="web.static.monaco-editor.vs.perl-DABw_TcH.js" />
+    <None Remove="web.static.monaco-editor.vs.pgsql-me_jFXeX.js" />
+    <None Remove="web.static.monaco-editor.vs.php-D_kh-9LK.js" />
+    <None Remove="web.static.monaco-editor.vs.pla-VfZjczW0.js" />
+    <None Remove="web.static.monaco-editor.vs.postiats-BBSzz8Pk.js" />
+    <None Remove="web.static.monaco-editor.vs.powerquery-Dt-g_2cc.js" />
+    <None Remove="web.static.monaco-editor.vs.powershell-B-7ap1zc.js" />
+    <None Remove="web.static.monaco-editor.vs.protobuf-BmtuEB1A.js" />
+    <None Remove="web.static.monaco-editor.vs.pug-BRpRNeEb.js" />
+    <None Remove="web.static.monaco-editor.vs.python-CasA8BlK.js" />
+    <None Remove="web.static.monaco-editor.vs.qsharp-BzsFaUU9.js" />
+    <None Remove="web.static.monaco-editor.vs.r-f8dDdrp4.js" />
+    <None Remove="web.static.monaco-editor.vs.razor-IGOwKAHu.js" />
+    <None Remove="web.static.monaco-editor.vs.redis-fvZQY4PI.js" />
+    <None Remove="web.static.monaco-editor.vs.redshift-45Et0LQi.js" />
+    <None Remove="web.static.monaco-editor.vs.restructuredtext-C7UUFKFD.js" />
+    <None Remove="web.static.monaco-editor.vs.ruby-CZO8zYTz.js" />
+    <None Remove="web.static.monaco-editor.vs.rust-Bfetafyc.js" />
+    <None Remove="web.static.monaco-editor.vs.sb-3GYllVck.js" />
+    <None Remove="web.static.monaco-editor.vs.scala-foMgrKo1.js" />
+    <None Remove="web.static.monaco-editor.vs.scheme-CHdMtr7p.js" />
+    <None Remove="web.static.monaco-editor.vs.scss-C1cmLt9V.js" />
+    <None Remove="web.static.monaco-editor.vs.shell-ClXCKCEW.js" />
+    <None Remove="web.static.monaco-editor.vs.solidity-MZ6ExpPy.js" />
+    <None Remove="web.static.monaco-editor.vs.sophia-DWkuSsPQ.js" />
+    <None Remove="web.static.monaco-editor.vs.sparql-AUGFYSyk.js" />
+    <None Remove="web.static.monaco-editor.vs.sql-32GpJSV2.js" />
+    <None Remove="web.static.monaco-editor.vs.st-CuDFIVZ_.js" />
+    <None Remove="web.static.monaco-editor.vs.swift-t-PfMj7W.js" />
+    <None Remove="web.static.monaco-editor.vs.systemverilog-Ch4vA8Yt.js" />
+    <None Remove="web.static.monaco-editor.vs.tcl-D74tq1nH.js" />
+    <None Remove="web.static.monaco-editor.vs.toggleHighContrast-DuqAmExZ.js" />
+    <None Remove="web.static.monaco-editor.vs.ts.worker-BLYAhMkX.js" />
+    <None Remove="web.static.monaco-editor.vs.tsMode-DB1GiNun.js" />
+    <None Remove="web.static.monaco-editor.vs.twig-C6taOxMV.js" />
+    <None Remove="web.static.monaco-editor.vs.typescript-BTLNeq8B.js" />
+    <None Remove="web.static.monaco-editor.vs.typespec-8OfoLt6R.js" />
+    <None Remove="web.static.monaco-editor.vs.vb-Dyb2648j.js" />
+    <None Remove="web.static.monaco-editor.vs.wgsl-BhLXMOR0.js" />
+    <None Remove="web.static.monaco-editor.vs.workers-BeMslOxK.js" />
+    <None Remove="web.static.monaco-editor.vs.xml-DHCggo_L.js" />
+    <None Remove="web.static.monaco-editor.vs.yaml-C-RIivnc.js" />
+    <None Remove="web.static.monaco-editor.vs.assets.css.worker-BpD9FCKP.js" />
+    <None Remove="web.static.monaco-editor.vs.assets.editor.worker-_vAIFJDs.js" />
+    <None Remove="web.static.monaco-editor.vs.assets.editorWebWorkerMain-DEgFqX2K.js" />
+    <None Remove="web.static.monaco-editor.vs.assets.html.worker-CLuInTTy.js" />
+    <None Remove="web.static.monaco-editor.vs.assets.json.worker-Csf_TLih.js" />
+    <None Remove="web.static.monaco-editor.vs.assets.ts.worker-g3pjEjl4.js" />
+    <None Remove="web.static.monaco-editor.vs.basic-languages.monaco.contribution.js" />
+    <None Remove="web.static.monaco-editor.vs.editor.editor.main.css" />
+    <None Remove="web.static.monaco-editor.vs.editor.editor.main.js" />
+    <None Remove="web.static.monaco-editor.vs.editor.editor.worker.js" />
+    <None Remove="web.static.monaco-editor.vs.language.css.css.worker.js" />
+    <None Remove="web.static.monaco-editor.vs.language.css.monaco.contribution.js" />
+    <None Remove="web.static.monaco-editor.vs.language.html.html.worker.js" />
+    <None Remove="web.static.monaco-editor.vs.language.html.monaco.contribution.js" />
+    <None Remove="web.static.monaco-editor.vs.language.json.json.worker.js" />
+    <None Remove="web.static.monaco-editor.vs.language.json.monaco.contribution.js" />
+    <None Remove="web.static.monaco-editor.vs.language.typescript.monaco.contribution.js" />
+    <None Remove="web.static.monaco-editor.vs.language.typescript.ts.worker.js" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.cs.d.ts" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.cs.js" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.de.d.ts" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.de.js" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.es.d.ts" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.es.js" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.fr.d.ts" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.fr.js" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.it.d.ts" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.it.js" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.ja.d.ts" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.ja.js" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.ko.d.ts" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.ko.js" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.pl.d.ts" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.pl.js" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.pt-br.d.ts" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.pt-br.js" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.ru.d.ts" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.ru.js" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.tr.d.ts" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.tr.js" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.zh-cn.d.ts" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.zh-cn.js" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.zh-tw.d.ts" />
+    <None Remove="web.static.monaco-editor.vs.nls.lang.zh-tw.js" />
+    <None Remove="web.streamer.mitm.html" />
+    <None Remove="web.streamer.sw.js" />
+    <EmbeddedResource Include="web.index.html" LogicalName="web/index.html" />
+    <EmbeddedResource Include="web.VERSION" LogicalName="web/VERSION" />
+    <EmbeddedResource Include="web.assets.2fa-De141i9I.js" LogicalName="web/assets/2fa-De141i9I.js" />
+    <EmbeddedResource Include="web.assets.2fa-legacy-BsL85pTT.js" LogicalName="web/assets/2fa-legacy-BsL85pTT.js" />
+    <EmbeddedResource Include="web.assets.About-CIxSymLd.js" LogicalName="web/assets/About-CIxSymLd.js" />
+    <EmbeddedResource Include="web.assets.About-legacy-CY7faNJs.js" LogicalName="web/assets/About-legacy-CY7faNJs.js" />
+    <EmbeddedResource Include="web.assets.AddOrEdit-2Rx9syqT.js" LogicalName="web/assets/AddOrEdit-2Rx9syqT.js" />
+    <EmbeddedResource Include="web.assets.AddOrEdit-Boycf8ih.js" LogicalName="web/assets/AddOrEdit-Boycf8ih.js" />
+    <EmbeddedResource Include="web.assets.AddOrEdit-BsEaE1zq.js" LogicalName="web/assets/AddOrEdit-BsEaE1zq.js" />
+    <EmbeddedResource Include="web.assets.AddOrEdit-CfSh1pVW.js" LogicalName="web/assets/AddOrEdit-CfSh1pVW.js" />
+    <EmbeddedResource Include="web.assets.AddOrEdit-legacy-CCZ_QQqR.js" LogicalName="web/assets/AddOrEdit-legacy-CCZ_QQqR.js" />
+    <EmbeddedResource Include="web.assets.AddOrEdit-legacy-CvIu5qIY.js" LogicalName="web/assets/AddOrEdit-legacy-CvIu5qIY.js" />
+    <EmbeddedResource Include="web.assets.AddOrEdit-legacy-D4aRmyEC.js" LogicalName="web/assets/AddOrEdit-legacy-D4aRmyEC.js" />
+    <EmbeddedResource Include="web.assets.AddOrEdit-legacy-DwkzoYia.js" LogicalName="web/assets/AddOrEdit-legacy-DwkzoYia.js" />
+    <EmbeddedResource Include="web.assets.AddPlugin-BX1tabqo.js" LogicalName="web/assets/AddPlugin-BX1tabqo.js" />
+    <EmbeddedResource Include="web.assets.AddPlugin-legacy-DLtxMiJP.js" LogicalName="web/assets/AddPlugin-legacy-DLtxMiJP.js" />
+    <EmbeddedResource Include="web.assets.aliyun_video-BfvyFuMJ.js" LogicalName="web/assets/aliyun_video-BfvyFuMJ.js" />
+    <EmbeddedResource Include="web.assets.aliyun_video-legacy-EfO_ypMM.js" LogicalName="web/assets/aliyun_video-legacy-EfO_ypMM.js" />
+    <EmbeddedResource Include="web.assets.ar-SA-DqN8mogk.js" LogicalName="web/assets/ar-SA-DqN8mogk.js" />
+    <EmbeddedResource Include="web.assets.ar-SA-legacy-BgZJ506d.js" LogicalName="web/assets/ar-SA-legacy-BgZJ506d.js" />
+    <EmbeddedResource Include="web.assets.archive-Cf7NBfUZ.js" LogicalName="web/assets/archive-Cf7NBfUZ.js" />
+    <EmbeddedResource Include="web.assets.archive-legacy-D3ACtO5N.js" LogicalName="web/assets/archive-legacy-D3ACtO5N.js" />
+    <EmbeddedResource Include="web.assets.artplayer-CFX5nSme.js" LogicalName="web/assets/artplayer-CFX5nSme.js" />
+    <EmbeddedResource Include="web.assets.artplayer-Cs9jAA1n.js" LogicalName="web/assets/artplayer-Cs9jAA1n.js" />
+    <EmbeddedResource Include="web.assets.artplayer-ik9146Me.css" LogicalName="web/assets/artplayer-ik9146Me.css" />
+    <EmbeddedResource Include="web.assets.artplayer-legacy-DiyKTp83.js" LogicalName="web/assets/artplayer-legacy-DiyKTp83.js" />
+    <EmbeddedResource Include="web.assets.artplayer-legacy-_GnIsEMj.js" LogicalName="web/assets/artplayer-legacy-_GnIsEMj.js" />
+    <EmbeddedResource Include="web.assets.asciinema-CYlfL0EL.js" LogicalName="web/assets/asciinema-CYlfL0EL.js" />
+    <EmbeddedResource Include="web.assets.asciinema-legacy-Dh1oiiUZ.js" LogicalName="web/assets/asciinema-legacy-Dh1oiiUZ.js" />
+    <EmbeddedResource Include="web.assets.asciinema-MRIDDBHO.css" LogicalName="web/assets/asciinema-MRIDDBHO.css" />
+    <EmbeddedResource Include="web.assets.audio-BrdMqA2-.js" LogicalName="web/assets/audio-BrdMqA2-.js" />
+    <EmbeddedResource Include="web.assets.audio-C88ImxMp.css" LogicalName="web/assets/audio-C88ImxMp.css" />
+    <EmbeddedResource Include="web.assets.audio-legacy-OkCXi09F.js" LogicalName="web/assets/audio-legacy-OkCXi09F.js" />
+    <EmbeddedResource Include="web.assets.backup-restore-legacy-BkWXrfVs.js" LogicalName="web/assets/backup-restore-legacy-BkWXrfVs.js" />
+    <EmbeddedResource Include="web.assets.backup-restore-rZ4sWryv.js" LogicalName="web/assets/backup-restore-rZ4sWryv.js" />
+    <EmbeddedResource Include="web.assets.bn-BD-DMyproVk.js" LogicalName="web/assets/bn-BD-DMyproVk.js" />
+    <EmbeddedResource Include="web.assets.bn-BD-legacy-C1vRwK2m.js" LogicalName="web/assets/bn-BD-legacy-C1vRwK2m.js" />
+    <EmbeddedResource Include="web.assets.BookLibrary-JDEO8n73.js" LogicalName="web/assets/BookLibrary-JDEO8n73.js" />
+    <EmbeddedResource Include="web.assets.BookLibrary-legacy-CSVbwT36.js" LogicalName="web/assets/BookLibrary-legacy-CSVbwT36.js" />
+    <EmbeddedResource Include="web.assets.browser-BKLM0ThC-BCLQGPD6-K7viyWXg.js" LogicalName="web/assets/browser-BKLM0ThC-BCLQGPD6-K7viyWXg.js" />
+    <EmbeddedResource Include="web.assets.browser-BKLM0ThC-BCLQGPD6-legacy-C6z3hjXg.js" LogicalName="web/assets/browser-BKLM0ThC-BCLQGPD6-legacy-C6z3hjXg.js" />
+    <EmbeddedResource Include="web.assets.cg-Clc4E-xH.js" LogicalName="web/assets/cg-Clc4E-xH.js" />
+    <EmbeddedResource Include="web.assets.cg-legacy-C5kza5lT.js" LogicalName="web/assets/cg-legacy-C5kza5lT.js" />
+    <EmbeddedResource Include="web.assets.Common-DJztyPC3.js" LogicalName="web/assets/Common-DJztyPC3.js" />
+    <EmbeddedResource Include="web.assets.Common-legacy-BfVLth6V.js" LogicalName="web/assets/Common-legacy-BfVLth6V.js" />
+    <EmbeddedResource Include="web.assets.components-CrPn0r4b.js" LogicalName="web/assets/components-CrPn0r4b.js" />
+    <EmbeddedResource Include="web.assets.components-CvTlA6jk.css" LogicalName="web/assets/components-CvTlA6jk.css" />
+    <EmbeddedResource Include="web.assets.components-legacy-D7zKeu5d.js" LogicalName="web/assets/components-legacy-D7zKeu5d.js" />
+    <EmbeddedResource Include="web.assets.ConfigPlugin-Drh6LdDp.js" LogicalName="web/assets/ConfigPlugin-Drh6LdDp.js" />
+    <EmbeddedResource Include="web.assets.ConfigPlugin-legacy-D-7Kz1Pv.js" LogicalName="web/assets/ConfigPlugin-legacy-D-7Kz1Pv.js" />
+    <EmbeddedResource Include="web.assets.Copy-Dvp-Ovit.js" LogicalName="web/assets/Copy-Dvp-Ovit.js" />
+    <EmbeddedResource Include="web.assets.Copy-legacy-BrWfF7Jq.js" LogicalName="web/assets/Copy-legacy-BrWfF7Jq.js" />
+    <EmbeddedResource Include="web.assets.crypto-js-BW6BuKCF.js" LogicalName="web/assets/crypto-js-BW6BuKCF.js" />
+    <EmbeddedResource Include="web.assets.crypto-js-legacy-CrlDICmh.js" LogicalName="web/assets/crypto-js-legacy-CrlDICmh.js" />
+    <EmbeddedResource Include="web.assets.da-DK-legacy-D8f1z1K8.js" LogicalName="web/assets/da-DK-legacy-D8f1z1K8.js" />
+    <EmbeddedResource Include="web.assets.da-DK-WxeVR26j.js" LogicalName="web/assets/da-DK-WxeVR26j.js" />
+    <EmbeddedResource Include="web.assets.de-DE-CjaYW9K9.js" LogicalName="web/assets/de-DE-CjaYW9K9.js" />
+    <EmbeddedResource Include="web.assets.de-DE-legacy-3C5kPqLA.js" LogicalName="web/assets/de-DE-legacy-3C5kPqLA.js" />
+    <EmbeddedResource Include="web.assets.Decompress-BmXZF0Ri.js" LogicalName="web/assets/Decompress-BmXZF0Ri.js" />
+    <EmbeddedResource Include="web.assets.Decompress-legacy-Cg2JNsRx.js" LogicalName="web/assets/Decompress-legacy-Cg2JNsRx.js" />
+    <EmbeddedResource Include="web.assets.DeletePopover-BH-WTZ5o.js" LogicalName="web/assets/DeletePopover-BH-WTZ5o.js" />
+    <EmbeddedResource Include="web.assets.DeletePopover-legacy-BDd4WFL6.js" LogicalName="web/assets/DeletePopover-legacy-BDd4WFL6.js" />
+    <EmbeddedResource Include="web.assets.direct-engine-DVLMOJWp-CDn4SEA5.js" LogicalName="web/assets/direct-engine-DVLMOJWp-CDn4SEA5.js" />
+    <EmbeddedResource Include="web.assets.direct-engine-DVLMOJWp-legacy-xW7tAyDS.js" LogicalName="web/assets/direct-engine-DVLMOJWp-legacy-xW7tAyDS.js" />
+    <EmbeddedResource Include="web.assets.doc-BaEtl25u.js" LogicalName="web/assets/doc-BaEtl25u.js" />
+    <EmbeddedResource Include="web.assets.doc-legacy-B88hW6z8.js" LogicalName="web/assets/doc-legacy-B88hW6z8.js" />
+    <EmbeddedResource Include="web.assets.download-Cipqbiwk.js" LogicalName="web/assets/download-Cipqbiwk.js" />
+    <EmbeddedResource Include="web.assets.download-legacy-dQHjyFmU.js" LogicalName="web/assets/download-legacy-dQHjyFmU.js" />
+    <EmbeddedResource Include="web.assets.en-Cb1udzIe.js" LogicalName="web/assets/en-Cb1udzIe.js" />
+    <EmbeddedResource Include="web.assets.en-legacy-BQtTlzox.js" LogicalName="web/assets/en-legacy-BQtTlzox.js" />
+    <EmbeddedResource Include="web.assets.entry-B8dK-SZU.js" LogicalName="web/assets/entry-B8dK-SZU.js" />
+    <EmbeddedResource Include="web.assets.entry-BCWu9CWc.js" LogicalName="web/assets/entry-BCWu9CWc.js" />
+    <EmbeddedResource Include="web.assets.entry-BF-przoA.js" LogicalName="web/assets/entry-BF-przoA.js" />
+    <EmbeddedResource Include="web.assets.entry-BMXQi4nj.js" LogicalName="web/assets/entry-BMXQi4nj.js" />
+    <EmbeddedResource Include="web.assets.entry-Bpe2g6NB.js" LogicalName="web/assets/entry-Bpe2g6NB.js" />
+    <EmbeddedResource Include="web.assets.entry-BviCCWlL.js" LogicalName="web/assets/entry-BviCCWlL.js" />
+    <EmbeddedResource Include="web.assets.entry-C-nZBWlj.js" LogicalName="web/assets/entry-C-nZBWlj.js" />
+    <EmbeddedResource Include="web.assets.entry-C15x657i.js" LogicalName="web/assets/entry-C15x657i.js" />
+    <EmbeddedResource Include="web.assets.entry-C1ca3zsT.js" LogicalName="web/assets/entry-C1ca3zsT.js" />
+    <EmbeddedResource Include="web.assets.entry-CC194E4t.js" LogicalName="web/assets/entry-CC194E4t.js" />
+    <EmbeddedResource Include="web.assets.entry-CCNlvDyW.js" LogicalName="web/assets/entry-CCNlvDyW.js" />
+    <EmbeddedResource Include="web.assets.entry-CrtOVFgF.js" LogicalName="web/assets/entry-CrtOVFgF.js" />
+    <EmbeddedResource Include="web.assets.entry-Csfq35vk.js" LogicalName="web/assets/entry-Csfq35vk.js" />
+    <EmbeddedResource Include="web.assets.entry-CvrJk3Bk.js" LogicalName="web/assets/entry-CvrJk3Bk.js" />
+    <EmbeddedResource Include="web.assets.entry-D6LFblI0.js" LogicalName="web/assets/entry-D6LFblI0.js" />
+    <EmbeddedResource Include="web.assets.entry-DKBHF_y5.js" LogicalName="web/assets/entry-DKBHF_y5.js" />
+    <EmbeddedResource Include="web.assets.entry-Dkwaz6WA.js" LogicalName="web/assets/entry-Dkwaz6WA.js" />
+    <EmbeddedResource Include="web.assets.entry-DO9TKUpo.js" LogicalName="web/assets/entry-DO9TKUpo.js" />
+    <EmbeddedResource Include="web.assets.entry-fAHE2cch.js" LogicalName="web/assets/entry-fAHE2cch.js" />
+    <EmbeddedResource Include="web.assets.entry-ke02qtMN.js" LogicalName="web/assets/entry-ke02qtMN.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-anBn7AiC.js" LogicalName="web/assets/entry-legacy-anBn7AiC.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-B44i5ZUr.js" LogicalName="web/assets/entry-legacy-B44i5ZUr.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-BeDijpeA.js" LogicalName="web/assets/entry-legacy-BeDijpeA.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-Bkl7XAXL.js" LogicalName="web/assets/entry-legacy-Bkl7XAXL.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-BLo2lkoi.js" LogicalName="web/assets/entry-legacy-BLo2lkoi.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-BUUsIUUq.js" LogicalName="web/assets/entry-legacy-BUUsIUUq.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-C9v0p6XD.js" LogicalName="web/assets/entry-legacy-C9v0p6XD.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-CBVPKpt1.js" LogicalName="web/assets/entry-legacy-CBVPKpt1.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-CE45S3uF.js" LogicalName="web/assets/entry-legacy-CE45S3uF.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-CNHUJLf6.js" LogicalName="web/assets/entry-legacy-CNHUJLf6.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-CtjrJann.js" LogicalName="web/assets/entry-legacy-CtjrJann.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-Cyg9LCdf.js" LogicalName="web/assets/entry-legacy-Cyg9LCdf.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-D-84AnJ3.js" LogicalName="web/assets/entry-legacy-D-84AnJ3.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-DG98zewm.js" LogicalName="web/assets/entry-legacy-DG98zewm.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-Dju_VR2S.js" LogicalName="web/assets/entry-legacy-Dju_VR2S.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-Dkxe9Ngf.js" LogicalName="web/assets/entry-legacy-Dkxe9Ngf.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-DLWbzUGl.js" LogicalName="web/assets/entry-legacy-DLWbzUGl.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-Dq3OO_zc.js" LogicalName="web/assets/entry-legacy-Dq3OO_zc.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-Ds4wTtxT.js" LogicalName="web/assets/entry-legacy-Ds4wTtxT.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-DTEbGwfJ.js" LogicalName="web/assets/entry-legacy-DTEbGwfJ.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-DZwQ-kzP.js" LogicalName="web/assets/entry-legacy-DZwQ-kzP.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-gunmWHDw.js" LogicalName="web/assets/entry-legacy-gunmWHDw.js" />
+    <EmbeddedResource Include="web.assets.entry-legacy-OYxP5-Sg.js" LogicalName="web/assets/entry-legacy-OYxP5-Sg.js" />
+    <EmbeddedResource Include="web.assets.entry-NGUaWV5v.js" LogicalName="web/assets/entry-NGUaWV5v.js" />
+    <EmbeddedResource Include="web.assets.entry-x2x1ahbj.js" LogicalName="web/assets/entry-x2x1ahbj.js" />
+    <EmbeddedResource Include="web.assets.entry-xG-ZHI-J.js" LogicalName="web/assets/entry-xG-ZHI-J.js" />
+    <EmbeddedResource Include="web.assets.es-ES-CYoaqizM.js" LogicalName="web/assets/es-ES-CYoaqizM.js" />
+    <EmbeddedResource Include="web.assets.es-ES-legacy-CIrReLJ9.js" LogicalName="web/assets/es-ES-legacy-CIrReLJ9.js" />
+    <EmbeddedResource Include="web.assets.fa-BbQengPI.js" LogicalName="web/assets/fa-BbQengPI.js" />
+    <EmbeddedResource Include="web.assets.fa-legacy-D7LkyTDL.js" LogicalName="web/assets/fa-legacy-D7LkyTDL.js" />
+    <EmbeddedResource Include="web.assets.fi-DlOPVCZw.js" LogicalName="web/assets/fi-DlOPVCZw.js" />
+    <EmbeddedResource Include="web.assets.fi-legacy-AiUM4hMR.js" LogicalName="web/assets/fi-legacy-AiUM4hMR.js" />
+    <EmbeddedResource Include="web.assets.File-DazmszLv.js" LogicalName="web/assets/File-DazmszLv.js" />
+    <EmbeddedResource Include="web.assets.File-legacy-CrXucVdk.js" LogicalName="web/assets/File-legacy-CrXucVdk.js" />
+    <EmbeddedResource Include="web.assets.flash-BEkS9Snd.js" LogicalName="web/assets/flash-BEkS9Snd.js" />
+    <EmbeddedResource Include="web.assets.flash-legacy-DDtQeIh9.js" LogicalName="web/assets/flash-legacy-DDtQeIh9.js" />
+    <EmbeddedResource Include="web.assets.Folder-BaZd8M-B.css" LogicalName="web/assets/Folder-BaZd8M-B.css" />
+    <EmbeddedResource Include="web.assets.Folder-BtI9iBQv.js" LogicalName="web/assets/Folder-BtI9iBQv.js" />
+    <EmbeddedResource Include="web.assets.Folder-legacy-C4b5UXYb.js" LogicalName="web/assets/Folder-legacy-C4b5UXYb.js" />
+    <EmbeddedResource Include="web.assets.fr-FR-BZ82_NTj.js" LogicalName="web/assets/fr-FR-BZ82_NTj.js" />
+    <EmbeddedResource Include="web.assets.fr-FR-legacy-CNyeTGfV.js" LogicalName="web/assets/fr-FR-legacy-CNyeTGfV.js" />
+    <EmbeddedResource Include="web.assets.Grid-Ds-vV3B2.js" LogicalName="web/assets/Grid-Ds-vV3B2.js" />
+    <EmbeddedResource Include="web.assets.Grid-legacy-DCJI79Y8.js" LogicalName="web/assets/Grid-legacy-DCJI79Y8.js" />
+    <EmbeddedResource Include="web.assets.GridItem-CO8qoX8K.js" LogicalName="web/assets/GridItem-CO8qoX8K.js" />
+    <EmbeddedResource Include="web.assets.GridItem-legacy-DCZ_S5xO.js" LogicalName="web/assets/GridItem-legacy-DCZ_S5xO.js" />
+    <EmbeddedResource Include="web.assets.helper-B7VVuwlr.js" LogicalName="web/assets/helper-B7VVuwlr.js" />
+    <EmbeddedResource Include="web.assets.helper-DnZpKap1.js" LogicalName="web/assets/helper-DnZpKap1.js" />
+    <EmbeddedResource Include="web.assets.helper-legacy-CnTFEwqx.js" LogicalName="web/assets/helper-legacy-CnTFEwqx.js" />
+    <EmbeddedResource Include="web.assets.helper-legacy-CSBAnmo8.js" LogicalName="web/assets/helper-legacy-CSBAnmo8.js" />
+    <EmbeddedResource Include="web.assets.hi-IN-7trvzeDT.js" LogicalName="web/assets/hi-IN-7trvzeDT.js" />
+    <EmbeddedResource Include="web.assets.hi-IN-legacy-DHNbmgFy.js" LogicalName="web/assets/hi-IN-legacy-DHNbmgFy.js" />
+    <EmbeddedResource Include="web.assets.hi-legacy-DD4BQcuu.js" LogicalName="web/assets/hi-legacy-DD4BQcuu.js" />
+    <EmbeddedResource Include="web.assets.hi-ZI1rbtEr.js" LogicalName="web/assets/hi-ZI1rbtEr.js" />
+    <EmbeddedResource Include="web.assets.hls-BLxUipwp.js" LogicalName="web/assets/hls-BLxUipwp.js" />
+    <EmbeddedResource Include="web.assets.hls-legacy-BboJoq4T.js" LogicalName="web/assets/hls-legacy-BboJoq4T.js" />
+    <EmbeddedResource Include="web.assets.html-legacy-DslxRfL3.js" LogicalName="web/assets/html-legacy-DslxRfL3.js" />
+    <EmbeddedResource Include="web.assets.html-_M99DWOK.js" LogicalName="web/assets/html-_M99DWOK.js" />
+    <EmbeddedResource Include="web.assets.id-ID-BSAWuO5o.js" LogicalName="web/assets/id-ID-BSAWuO5o.js" />
+    <EmbeddedResource Include="web.assets.id-ID-legacy-Bfa4OCgl.js" LogicalName="web/assets/id-ID-legacy-Bfa4OCgl.js" />
+    <EmbeddedResource Include="web.assets.im-CKptI83P.js" LogicalName="web/assets/im-CKptI83P.js" />
+    <EmbeddedResource Include="web.assets.im-legacy-DjblffLX.js" LogicalName="web/assets/im-legacy-DjblffLX.js" />
+    <EmbeddedResource Include="web.assets.image-BW-be3DX.js" LogicalName="web/assets/image-BW-be3DX.js" />
+    <EmbeddedResource Include="web.assets.image-legacy-DQBgAtXI.js" LogicalName="web/assets/image-legacy-DQBgAtXI.js" />
+    <EmbeddedResource Include="web.assets.ImageLibrary-BHC5NSDJ.js" LogicalName="web/assets/ImageLibrary-BHC5NSDJ.js" />
+    <EmbeddedResource Include="web.assets.ImageLibrary-legacy-CsKA7e5Z.js" LogicalName="web/assets/ImageLibrary-legacy-CsKA7e5Z.js" />
+    <EmbeddedResource Include="web.assets.Images-legacy-Do9rZ97N.js" LogicalName="web/assets/Images-legacy-Do9rZ97N.js" />
+    <EmbeddedResource Include="web.assets.Images-POWIWJRu.js" LogicalName="web/assets/Images-POWIWJRu.js" />
+    <EmbeddedResource Include="web.assets.ImageWithError-DdKD00vT.js" LogicalName="web/assets/ImageWithError-DdKD00vT.js" />
+    <EmbeddedResource Include="web.assets.ImageWithError-legacy-CIf5KvLc.js" LogicalName="web/assets/ImageWithError-legacy-CIf5KvLc.js" />
+    <EmbeddedResource Include="web.assets.index-C0c7hR9q.js" LogicalName="web/assets/index-C0c7hR9q.js" />
+    <EmbeddedResource Include="web.assets.index-CEjh6L5N.css" LogicalName="web/assets/index-CEjh6L5N.css" />
+    <EmbeddedResource Include="web.assets.index-legacy-CSIaS1TP.js" LogicalName="web/assets/index-legacy-CSIaS1TP.js" />
+    <EmbeddedResource Include="web.assets.index_page-CUUc-xi9.js" LogicalName="web/assets/index_page-CUUc-xi9.js" />
+    <EmbeddedResource Include="web.assets.index_page-legacy-YHY8DA69.js" LogicalName="web/assets/index_page-legacy-YHY8DA69.js" />
+    <EmbeddedResource Include="web.assets.info-legacy-BMCNPGys.js" LogicalName="web/assets/info-legacy-BMCNPGys.js" />
+    <EmbeddedResource Include="web.assets.info-xk5AfkQP.js" LogicalName="web/assets/info-xk5AfkQP.js" />
+    <EmbeddedResource Include="web.assets.init-BYflJ4-6.js" LogicalName="web/assets/init-BYflJ4-6.js" />
+    <EmbeddedResource Include="web.assets.init-legacy-C758Nt9w.js" LogicalName="web/assets/init-legacy-C758Nt9w.js" />
+    <EmbeddedResource Include="web.assets.ipa-DUjqDIIq.js" LogicalName="web/assets/ipa-DUjqDIIq.js" />
+    <EmbeddedResource Include="web.assets.ipa-legacy-Dir1TV4u.js" LogicalName="web/assets/ipa-legacy-Dir1TV4u.js" />
+    <EmbeddedResource Include="web.assets.it-IT-iloEuPR-.js" LogicalName="web/assets/it-IT-iloEuPR-.js" />
+    <EmbeddedResource Include="web.assets.it-IT-legacy-G3ZIifWq.js" LogicalName="web/assets/it-IT-legacy-G3ZIifWq.js" />
+    <EmbeddedResource Include="web.assets.item_type-DTl7DGM_.js" LogicalName="web/assets/item_type-DTl7DGM_.js" />
+    <EmbeddedResource Include="web.assets.item_type-legacy-BjW7l3Pn.js" LogicalName="web/assets/item_type-legacy-BjW7l3Pn.js" />
+    <EmbeddedResource Include="web.assets.ja-JP-as8hZ_Qv.js" LogicalName="web/assets/ja-JP-as8hZ_Qv.js" />
+    <EmbeddedResource Include="web.assets.ja-JP-legacy-CIwskGb3.js" LogicalName="web/assets/ja-JP-legacy-CIwskGb3.js" />
+    <EmbeddedResource Include="web.assets.ko-KR-Bp3d7kcF.js" LogicalName="web/assets/ko-KR-Bp3d7kcF.js" />
+    <EmbeddedResource Include="web.assets.ko-KR-legacy-Dvgeoqjg.js" LogicalName="web/assets/ko-KR-legacy-Dvgeoqjg.js" />
+    <EmbeddedResource Include="web.assets.Layout-Cx0u9Mxs.js" LogicalName="web/assets/Layout-Cx0u9Mxs.js" />
+    <EmbeddedResource Include="web.assets.Layout-legacy-CIerZFRQ.js" LogicalName="web/assets/Layout-legacy-CIerZFRQ.js" />
+    <EmbeddedResource Include="web.assets.lg-B0dIV2BS.svg" LogicalName="web/assets/lg-B0dIV2BS.svg" />
+    <EmbeddedResource Include="web.assets.lg-CosQH4Cu.woff" LogicalName="web/assets/lg-CosQH4Cu.woff" />
+    <EmbeddedResource Include="web.assets.lg-oyjwlqP2.ttf" LogicalName="web/assets/lg-oyjwlqP2.ttf" />
+    <EmbeddedResource Include="web.assets.lib-CWiDVcyh.js" LogicalName="web/assets/lib-CWiDVcyh.js" />
+    <EmbeddedResource Include="web.assets.lib-dRbAPDIo.js" LogicalName="web/assets/lib-dRbAPDIo.js" />
+    <EmbeddedResource Include="web.assets.lib-legacy-D389x2d_.js" LogicalName="web/assets/lib-legacy-D389x2d_.js" />
+    <EmbeddedResource Include="web.assets.lib-legacy-EjtR_uUD.js" LogicalName="web/assets/lib-legacy-EjtR_uUD.js" />
+    <EmbeddedResource Include="web.assets.List-B0glHAP0.js" LogicalName="web/assets/List-B0glHAP0.js" />
+    <EmbeddedResource Include="web.assets.List-legacy-CLLBCBvX.js" LogicalName="web/assets/List-legacy-CLLBCBvX.js" />
+    <EmbeddedResource Include="web.assets.loading-BZOHaeKn.gif" LogicalName="web/assets/loading-BZOHaeKn.gif" />
+    <EmbeddedResource Include="web.assets.login-CRvqbv3T.js" LogicalName="web/assets/login-CRvqbv3T.js" />
+    <EmbeddedResource Include="web.assets.login-legacy-DRNxBkBe.js" LogicalName="web/assets/login-legacy-DRNxBkBe.js" />
+    <EmbeddedResource Include="web.assets.LoginBg-D5u3bd4R.js" LogicalName="web/assets/LoginBg-D5u3bd4R.js" />
+    <EmbeddedResource Include="web.assets.LoginBg-legacy-f_M5K9Aa.js" LogicalName="web/assets/LoginBg-legacy-f_M5K9Aa.js" />
+    <EmbeddedResource Include="web.assets.manage-DjP0j4Iu.js" LogicalName="web/assets/manage-DjP0j4Iu.js" />
+    <EmbeddedResource Include="web.assets.manage-legacy-M9PS48ni.js" LogicalName="web/assets/manage-legacy-M9PS48ni.js" />
+    <EmbeddedResource Include="web.assets.markdown-legacy-w5o1cB9p.js" LogicalName="web/assets/markdown-legacy-w5o1cB9p.js" />
+    <EmbeddedResource Include="web.assets.markdown-LqsNj94A.js" LogicalName="web/assets/markdown-LqsNj94A.js" />
+    <EmbeddedResource Include="web.assets.markdown_with_word_wrap-fNZvbFeE.js" LogicalName="web/assets/markdown_with_word_wrap-fNZvbFeE.js" />
+    <EmbeddedResource Include="web.assets.markdown_with_word_wrap-legacy-DqnhLofZ.js" LogicalName="web/assets/markdown_with_word_wrap-legacy-DqnhLofZ.js" />
+    <EmbeddedResource Include="web.assets.MediaBrowser-DEIymSFk.js" LogicalName="web/assets/MediaBrowser-DEIymSFk.js" />
+    <EmbeddedResource Include="web.assets.MediaBrowser-legacy-CDgsXBAz.js" LogicalName="web/assets/MediaBrowser-legacy-CDgsXBAz.js" />
+    <EmbeddedResource Include="web.assets.mediabunny-ac3-DNwCQGWU.js" LogicalName="web/assets/mediabunny-ac3-DNwCQGWU.js" />
+    <EmbeddedResource Include="web.assets.mediabunny-ac3-legacy-DsUS2NjC.js" LogicalName="web/assets/mediabunny-ac3-legacy-DsUS2NjC.js" />
+    <EmbeddedResource Include="web.assets.MediaItemDetail-BXn1f0hM.js" LogicalName="web/assets/MediaItemDetail-BXn1f0hM.js" />
+    <EmbeddedResource Include="web.assets.MediaItemDetail-legacy-BVu-zaVv.js" LogicalName="web/assets/MediaItemDetail-legacy-BVu-zaVv.js" />
+    <EmbeddedResource Include="web.assets.MediaManage-Co7XuPMl.js" LogicalName="web/assets/MediaManage-Co7XuPMl.js" />
+    <EmbeddedResource Include="web.assets.MediaManage-legacy-xfd9FvRJ.js" LogicalName="web/assets/MediaManage-legacy-xfd9FvRJ.js" />
+    <EmbeddedResource Include="web.assets.MediaPlayButton-C-g9O4WI.js" LogicalName="web/assets/MediaPlayButton-C-g9O4WI.js" />
+    <EmbeddedResource Include="web.assets.MediaPlayButton-legacy-DGN6GOzy.js" LogicalName="web/assets/MediaPlayButton-legacy-DGN6GOzy.js" />
+    <EmbeddedResource Include="web.assets.MediaScrapePage-legacy-C7J85W5-.js" LogicalName="web/assets/MediaScrapePage-legacy-C7J85W5-.js" />
+    <EmbeddedResource Include="web.assets.MediaScrapePage-OCrwbsYH.js" LogicalName="web/assets/MediaScrapePage-OCrwbsYH.js" />
+    <EmbeddedResource Include="web.assets.MediaSettingsPage-C71TNj_1.js" LogicalName="web/assets/MediaSettingsPage-C71TNj_1.js" />
+    <EmbeddedResource Include="web.assets.MediaSettingsPage-legacy-Br9q_Non.js" LogicalName="web/assets/MediaSettingsPage-legacy-Br9q_Non.js" />
+    <EmbeddedResource Include="web.assets.MediaStrmPage-D63GdfAL.js" LogicalName="web/assets/MediaStrmPage-D63GdfAL.js" />
+    <EmbeddedResource Include="web.assets.MediaStrmPage-legacy-FJprCSUx.js" LogicalName="web/assets/MediaStrmPage-legacy-FJprCSUx.js" />
+    <EmbeddedResource Include="web.assets.media_api-CWvF4HdX.js" LogicalName="web/assets/media_api-CWvF4HdX.js" />
+    <EmbeddedResource Include="web.assets.media_api-legacy-Bt6D6bWj.js" LogicalName="web/assets/media_api-legacy-Bt6D6bWj.js" />
+    <EmbeddedResource Include="web.assets.media_cover-C_Q7Os5M.js" LogicalName="web/assets/media_cover-C_Q7Os5M.js" />
+    <EmbeddedResource Include="web.assets.media_cover-legacy-RZtscPuf.js" LogicalName="web/assets/media_cover-legacy-RZtscPuf.js" />
+    <EmbeddedResource Include="web.assets.Messenger-legacy-B-VoXORM.js" LogicalName="web/assets/Messenger-legacy-B-VoXORM.js" />
+    <EmbeddedResource Include="web.assets.Messenger-urYO63Dk.js" LogicalName="web/assets/Messenger-urYO63Dk.js" />
+    <EmbeddedResource Include="web.assets.Metas-CHGVr-cw.js" LogicalName="web/assets/Metas-CHGVr-cw.js" />
+    <EmbeddedResource Include="web.assets.Metas-legacy-D1kGhpbF.js" LogicalName="web/assets/Metas-legacy-D1kGhpbF.js" />
+    <EmbeddedResource Include="web.assets.micromark-factory-space-C61DdfyV.js" LogicalName="web/assets/micromark-factory-space-C61DdfyV.js" />
+    <EmbeddedResource Include="web.assets.micromark-factory-space-legacy-B8lmUSW5.js" LogicalName="web/assets/micromark-factory-space-legacy-B8lmUSW5.js" />
+    <EmbeddedResource Include="web.assets.Move-D6F5UsfI.js" LogicalName="web/assets/Move-D6F5UsfI.js" />
+    <EmbeddedResource Include="web.assets.Move-legacy-BFvddwq0.js" LogicalName="web/assets/Move-legacy-BFvddwq0.js" />
+    <EmbeddedResource Include="web.assets.MusicLibrary-BLjuQrwU.js" LogicalName="web/assets/MusicLibrary-BLjuQrwU.js" />
+    <EmbeddedResource Include="web.assets.MusicLibrary-legacy-lGcIUKki.js" LogicalName="web/assets/MusicLibrary-legacy-lGcIUKki.js" />
+    <EmbeddedResource Include="web.assets.nl-NL-Cv7EKLEv.js" LogicalName="web/assets/nl-NL-Cv7EKLEv.js" />
+    <EmbeddedResource Include="web.assets.nl-NL-legacy-cuyLpHBB.js" LogicalName="web/assets/nl-NL-legacy-cuyLpHBB.js" />
+    <EmbeddedResource Include="web.assets.no-NO-CBUES-Bh.js" LogicalName="web/assets/no-NO-CBUES-Bh.js" />
+    <EmbeddedResource Include="web.assets.no-NO-legacy-vhMQU_HN.js" LogicalName="web/assets/no-NO-legacy-vhMQU_HN.js" />
+    <EmbeddedResource Include="web.assets.offline_download-26QL3LNH.js" LogicalName="web/assets/offline_download-26QL3LNH.js" />
+    <EmbeddedResource Include="web.assets.offline_download-legacy-D4CUQlzt.js" LogicalName="web/assets/offline_download-legacy-D4CUQlzt.js" />
+    <EmbeddedResource Include="web.assets.open-with-Dr6DSVSk.js" LogicalName="web/assets/open-with-Dr6DSVSk.js" />
+    <EmbeddedResource Include="web.assets.open-with-legacy-BTK1iunz.js" LogicalName="web/assets/open-with-legacy-BTK1iunz.js" />
+    <EmbeddedResource Include="web.assets.OpenWithPlayer-0yKz-SxK.js" LogicalName="web/assets/OpenWithPlayer-0yKz-SxK.js" />
+    <EmbeddedResource Include="web.assets.OpenWithPlayer-legacy-B0vnlQZI.js" LogicalName="web/assets/OpenWithPlayer-legacy-B0vnlQZI.js" />
+    <EmbeddedResource Include="web.assets.Other-CheddWi_.js" LogicalName="web/assets/Other-CheddWi_.js" />
+    <EmbeddedResource Include="web.assets.Other-legacy-BcdnXIvv.js" LogicalName="web/assets/Other-legacy-BcdnXIvv.js" />
+    <EmbeddedResource Include="web.assets.PackageDownload-bK7uIDC8.js" LogicalName="web/assets/PackageDownload-bK7uIDC8.js" />
+    <EmbeddedResource Include="web.assets.PackageDownload-legacy-DTLcJHNy.js" LogicalName="web/assets/PackageDownload-legacy-DTLcJHNy.js" />
+    <EmbeddedResource Include="web.assets.Paginator-d2CQSr_e.js" LogicalName="web/assets/Paginator-d2CQSr_e.js" />
+    <EmbeddedResource Include="web.assets.Paginator-legacy-CF1dRJcg.js" LogicalName="web/assets/Paginator-legacy-CF1dRJcg.js" />
+    <EmbeddedResource Include="web.assets.Password-BqCsXaUe.js" LogicalName="web/assets/Password-BqCsXaUe.js" />
+    <EmbeddedResource Include="web.assets.Password-legacy-BouuM8e7.js" LogicalName="web/assets/Password-legacy-BouuM8e7.js" />
+    <EmbeddedResource Include="web.assets.pdf-legacy-CRZ8ypJy.js" LogicalName="web/assets/pdf-legacy-CRZ8ypJy.js" />
+    <EmbeddedResource Include="web.assets.pdf-yGAlt4ea.js" LogicalName="web/assets/pdf-yGAlt4ea.js" />
+    <EmbeddedResource Include="web.assets.pdfium-BJ2Yip8Q.wasm" LogicalName="web/assets/pdfium-BJ2Yip8Q.wasm" />
+    <EmbeddedResource Include="web.assets.pdfium-DirGqPOJ.js" LogicalName="web/assets/pdfium-DirGqPOJ.js" />
+    <EmbeddedResource Include="web.assets.pdfium-legacy-C5zMqbyb.js" LogicalName="web/assets/pdfium-legacy-C5zMqbyb.js" />
+    <EmbeddedResource Include="web.assets.player-CJOsuBzL.js" LogicalName="web/assets/player-CJOsuBzL.js" />
+    <EmbeddedResource Include="web.assets.player-legacy-1dWLXbKj.js" LogicalName="web/assets/player-legacy-1dWLXbKj.js" />
+    <EmbeddedResource Include="web.assets.plist-legacy-CHecTDAx.js" LogicalName="web/assets/plist-legacy-CHecTDAx.js" />
+    <EmbeddedResource Include="web.assets.plist-SC8q31w-.js" LogicalName="web/assets/plist-SC8q31w-.js" />
+    <EmbeddedResource Include="web.assets.plugins-DQPwNUiP.js" LogicalName="web/assets/plugins-DQPwNUiP.js" />
+    <EmbeddedResource Include="web.assets.plugins-legacy-Bo7E3TDu.js" LogicalName="web/assets/plugins-legacy-Bo7E3TDu.js" />
+    <EmbeddedResource Include="web.assets.polyfills-legacy-DyvamB6a.js" LogicalName="web/assets/polyfills-legacy-DyvamB6a.js" />
+    <EmbeddedResource Include="web.assets.ppt-BPMKlOOm.js" LogicalName="web/assets/ppt-BPMKlOOm.js" />
+    <EmbeddedResource Include="web.assets.ppt-legacy-DIaLcWph.js" LogicalName="web/assets/ppt-legacy-DIaLcWph.js" />
+    <EmbeddedResource Include="web.assets.preload-helper-BQHXVBWl.js" LogicalName="web/assets/preload-helper-BQHXVBWl.js" />
+    <EmbeddedResource Include="web.assets.preload-helper-legacy-Cz4LJ9k0.js" LogicalName="web/assets/preload-helper-legacy-Cz4LJ9k0.js" />
+    <EmbeddedResource Include="web.assets.previews-legacy-5T2pIx9Z.js" LogicalName="web/assets/previews-legacy-5T2pIx9Z.js" />
+    <EmbeddedResource Include="web.assets.previews-t00UdLs7.js" LogicalName="web/assets/previews-t00UdLs7.js" />
+    <EmbeddedResource Include="web.assets.Profile-BXMwt8zo.js" LogicalName="web/assets/Profile-BXMwt8zo.js" />
+    <EmbeddedResource Include="web.assets.Profile-legacy-D-ccb6Mr.js" LogicalName="web/assets/Profile-legacy-D-ccb6Mr.js" />
+    <EmbeddedResource Include="web.assets.pt-PT-Bg3KTL8s.js" LogicalName="web/assets/pt-PT-Bg3KTL8s.js" />
+    <EmbeddedResource Include="web.assets.pt-PT-legacy-DX3DTZzc.js" LogicalName="web/assets/pt-PT-legacy-DX3DTZzc.js" />
+    <EmbeddedResource Include="web.assets.PublicKeys-DRDjJTUW.js" LogicalName="web/assets/PublicKeys-DRDjJTUW.js" />
+    <EmbeddedResource Include="web.assets.PublicKeys-legacy-hY86mthV.js" LogicalName="web/assets/PublicKeys-legacy-hY86mthV.js" />
+    <EmbeddedResource Include="web.assets.rehype-katex-DAd9QR8o.js" LogicalName="web/assets/rehype-katex-DAd9QR8o.js" />
+    <EmbeddedResource Include="web.assets.rehype-katex-legacy-CmhU2PZm.js" LogicalName="web/assets/rehype-katex-legacy-CmhU2PZm.js" />
+    <EmbeddedResource Include="web.assets.remark-math-CrH6jL1K.js" LogicalName="web/assets/remark-math-CrH6jL1K.js" />
+    <EmbeddedResource Include="web.assets.remark-math-legacy-Bnng9ZKm.js" LogicalName="web/assets/remark-math-legacy-Bnng9ZKm.js" />
+    <EmbeddedResource Include="web.assets.ResponsiveGrid-Do8w5NkE.js" LogicalName="web/assets/ResponsiveGrid-Do8w5NkE.js" />
+    <EmbeddedResource Include="web.assets.ResponsiveGrid-legacy-BV9_xVMO.js" LogicalName="web/assets/ResponsiveGrid-legacy-BV9_xVMO.js" />
+    <EmbeddedResource Include="web.assets.ri-BGOGkVtw.js" LogicalName="web/assets/ri-BGOGkVtw.js" />
+    <EmbeddedResource Include="web.assets.ri-legacy-BiAwAEuL.js" LogicalName="web/assets/ri-legacy-BiAwAEuL.js" />
+    <EmbeddedResource Include="web.assets.rolldown-runtime-COiEfhsA.js" LogicalName="web/assets/rolldown-runtime-COiEfhsA.js" />
+    <EmbeddedResource Include="web.assets.rolldown-runtime-legacy-C3AR840j.js" LogicalName="web/assets/rolldown-runtime-legacy-C3AR840j.js" />
+    <EmbeddedResource Include="web.assets.ru-RU-BlydlDlB.js" LogicalName="web/assets/ru-RU-BlydlDlB.js" />
+    <EmbeddedResource Include="web.assets.ru-RU-legacy-CEcQThm9.js" LogicalName="web/assets/ru-RU-legacy-CEcQThm9.js" />
+    <EmbeddedResource Include="web.assets.S3-D51Fcc9z.js" LogicalName="web/assets/S3-D51Fcc9z.js" />
+    <EmbeddedResource Include="web.assets.S3-legacy-CQ782hwb.js" LogicalName="web/assets/S3-legacy-CQ782hwb.js" />
+    <EmbeddedResource Include="web.assets.Seed-CbkxYaKq.js" LogicalName="web/assets/Seed-CbkxYaKq.js" />
+    <EmbeddedResource Include="web.assets.Seed-DFUKJHtN.js" LogicalName="web/assets/Seed-DFUKJHtN.js" />
+    <EmbeddedResource Include="web.assets.Seed-legacy-CiRPRwAT.js" LogicalName="web/assets/Seed-legacy-CiRPRwAT.js" />
+    <EmbeddedResource Include="web.assets.Seed-legacy-Dmf-ZEm4.js" LogicalName="web/assets/Seed-legacy-Dmf-ZEm4.js" />
+    <EmbeddedResource Include="web.assets.SettingItem-hZRv41Ii.js" LogicalName="web/assets/SettingItem-hZRv41Ii.js" />
+    <EmbeddedResource Include="web.assets.SettingItem-legacy-CZ3GbaK2.js" LogicalName="web/assets/SettingItem-legacy-CZ3GbaK2.js" />
+    <EmbeddedResource Include="web.assets.Shares-Bok1ozgm.js" LogicalName="web/assets/Shares-Bok1ozgm.js" />
+    <EmbeddedResource Include="web.assets.Shares-legacy-BrBFAvs4.js" LogicalName="web/assets/Shares-legacy-BrBFAvs4.js" />
+    <EmbeddedResource Include="web.assets.si-6hyjHvIp.js" LogicalName="web/assets/si-6hyjHvIp.js" />
+    <EmbeddedResource Include="web.assets.si-legacy-Cgu6wQmG.js" LogicalName="web/assets/si-legacy-Cgu6wQmG.js" />
+    <EmbeddedResource Include="web.assets.storage-BJ3hd3EY.js" LogicalName="web/assets/storage-BJ3hd3EY.js" />
+    <EmbeddedResource Include="web.assets.storage-legacy-CbBDe48f.js" LogicalName="web/assets/storage-legacy-CbBDe48f.js" />
+    <EmbeddedResource Include="web.assets.Storages-C5iObMB0.js" LogicalName="web/assets/Storages-C5iObMB0.js" />
+    <EmbeddedResource Include="web.assets.Storages-legacy-BnOBLAOL.js" LogicalName="web/assets/Storages-legacy-BnOBLAOL.js" />
+    <EmbeddedResource Include="web.assets.store-BFZZVF2T.js" LogicalName="web/assets/store-BFZZVF2T.js" />
+    <EmbeddedResource Include="web.assets.store-legacy-DxhJyMhP.js" LogicalName="web/assets/store-legacy-DxhJyMhP.js" />
+    <EmbeddedResource Include="web.assets.stream-DGDOzXn7.js" LogicalName="web/assets/stream-DGDOzXn7.js" />
+    <EmbeddedResource Include="web.assets.stream-legacy-27584yYg.js" LogicalName="web/assets/stream-legacy-27584yYg.js" />
+    <EmbeddedResource Include="web.assets.style-BRgzLbL9.js" LogicalName="web/assets/style-BRgzLbL9.js" />
+    <EmbeddedResource Include="web.assets.style-legacy-DoOE_yoQ.js" LogicalName="web/assets/style-legacy-DoOE_yoQ.js" />
+    <EmbeddedResource Include="web.assets.style-Xdg_lEeV.css" LogicalName="web/assets/style-Xdg_lEeV.css" />
+    <EmbeddedResource Include="web.assets.sv-SE-DmKopBjB.js" LogicalName="web/assets/sv-SE-DmKopBjB.js" />
+    <EmbeddedResource Include="web.assets.sv-SE-legacy-CE0GCPSm.js" LogicalName="web/assets/sv-SE-legacy-CE0GCPSm.js" />
+    <EmbeddedResource Include="web.assets.tb-BOpT-CJr.js" LogicalName="web/assets/tb-BOpT-CJr.js" />
+    <EmbeddedResource Include="web.assets.tb-legacy-SSHDkT7P.js" LogicalName="web/assets/tb-legacy-SSHDkT7P.js" />
+    <EmbeddedResource Include="web.assets.test-BFZcgAbq.js" LogicalName="web/assets/test-BFZcgAbq.js" />
+    <EmbeddedResource Include="web.assets.test-legacy-C2WTj7bp.js" LogicalName="web/assets/test-legacy-C2WTj7bp.js" />
+    <EmbeddedResource Include="web.assets.text-editor-j1TtpUvw.js" LogicalName="web/assets/text-editor-j1TtpUvw.js" />
+    <EmbeddedResource Include="web.assets.text-editor-legacy-BV6hn7bY.js" LogicalName="web/assets/text-editor-legacy-BV6hn7bY.js" />
+    <EmbeddedResource Include="web.assets.th-TH-DpYen5mu.js" LogicalName="web/assets/th-TH-DpYen5mu.js" />
+    <EmbeddedResource Include="web.assets.th-TH-legacy-DgZZOIwO.js" LogicalName="web/assets/th-TH-legacy-DgZZOIwO.js" />
+    <EmbeddedResource Include="web.assets.torrent-BfSxZoz5.js" LogicalName="web/assets/torrent-BfSxZoz5.js" />
+    <EmbeddedResource Include="web.assets.torrent-legacy-BieNbSPM.js" LogicalName="web/assets/torrent-legacy-BieNbSPM.js" />
+    <EmbeddedResource Include="web.assets.tr-TR-CBg8rEyR.js" LogicalName="web/assets/tr-TR-CBg8rEyR.js" />
+    <EmbeddedResource Include="web.assets.tr-TR-legacy-Bd3qyoMC.js" LogicalName="web/assets/tr-TR-legacy-Bd3qyoMC.js" />
+    <EmbeddedResource Include="web.assets.Upload-B2LXzR95.js" LogicalName="web/assets/Upload-B2LXzR95.js" />
+    <EmbeddedResource Include="web.assets.Upload-DvnU0_xC.js" LogicalName="web/assets/Upload-DvnU0_xC.js" />
+    <EmbeddedResource Include="web.assets.Upload-legacy-Cfg9lqgi.js" LogicalName="web/assets/Upload-legacy-Cfg9lqgi.js" />
+    <EmbeddedResource Include="web.assets.Upload-legacy-nPuKS_f2.js" LogicalName="web/assets/Upload-legacy-nPuKS_f2.js" />
+    <EmbeddedResource Include="web.assets.ur-PK-DsrlUl1R.js" LogicalName="web/assets/ur-PK-DsrlUl1R.js" />
+    <EmbeddedResource Include="web.assets.ur-PK-legacy-C2dW_aKf.js" LogicalName="web/assets/ur-PK-legacy-C2dW_aKf.js" />
+    <EmbeddedResource Include="web.assets.url-inBMkvNm.js" LogicalName="web/assets/url-inBMkvNm.js" />
+    <EmbeddedResource Include="web.assets.url-legacy-CMfsfoHv.js" LogicalName="web/assets/url-legacy-CMfsfoHv.js" />
+    <EmbeddedResource Include="web.assets.useMediaRoute-CBcKDd_u.js" LogicalName="web/assets/useMediaRoute-CBcKDd_u.js" />
+    <EmbeddedResource Include="web.assets.useMediaRoute-legacy-DTrXRRv9.js" LogicalName="web/assets/useMediaRoute-legacy-DTrXRRv9.js" />
+    <EmbeddedResource Include="web.assets.Users-legacy-Cc0YnR29.js" LogicalName="web/assets/Users-legacy-Cc0YnR29.js" />
+    <EmbeddedResource Include="web.assets.Users-oVrNdiYH.js" LogicalName="web/assets/Users-oVrNdiYH.js" />
+    <EmbeddedResource Include="web.assets.vi-VN-BQmS80Fe.js" LogicalName="web/assets/vi-VN-BQmS80Fe.js" />
+    <EmbeddedResource Include="web.assets.vi-VN-legacy-BVUw4gOP.js" LogicalName="web/assets/vi-VN-legacy-BVUw4gOP.js" />
+    <EmbeddedResource Include="web.assets.video-CBmKP23d.js" LogicalName="web/assets/video-CBmKP23d.js" />
+    <EmbeddedResource Include="web.assets.video-legacy-D3MS542E.js" LogicalName="web/assets/video-legacy-D3MS542E.js" />
+    <EmbeddedResource Include="web.assets.video360-BrZXcxD-.css" LogicalName="web/assets/video360-BrZXcxD-.css" />
+    <EmbeddedResource Include="web.assets.video360-CCHFmeS6.js" LogicalName="web/assets/video360-CCHFmeS6.js" />
+    <EmbeddedResource Include="web.assets.video360-legacy-Cjeg1txF.js" LogicalName="web/assets/video360-legacy-Cjeg1txF.js" />
+    <EmbeddedResource Include="web.assets.VideoLibrary-BHHS_ErN.js" LogicalName="web/assets/VideoLibrary-BHHS_ErN.js" />
+    <EmbeddedResource Include="web.assets.VideoLibrary-legacy-Cn8AAATm.js" LogicalName="web/assets/VideoLibrary-legacy-Cn8AAATm.js" />
+    <EmbeddedResource Include="web.assets.video_box-CuXfMeEc.js" LogicalName="web/assets/video_box-CuXfMeEc.js" />
+    <EmbeddedResource Include="web.assets.video_box-legacy-BQoU8hvV.js" LogicalName="web/assets/video_box-legacy-BQoU8hvV.js" />
+    <EmbeddedResource Include="web.assets.worker-engine-BCCrxWYm-CYPBUG3t.js" LogicalName="web/assets/worker-engine-BCCrxWYm-CYPBUG3t.js" />
+    <EmbeddedResource Include="web.assets.worker-engine-BCCrxWYm-legacy-zwv_PZAo.js" LogicalName="web/assets/worker-engine-BCCrxWYm-legacy-zwv_PZAo.js" />
+    <EmbeddedResource Include="web.assets.xls-BioBMv80.js" LogicalName="web/assets/xls-BioBMv80.js" />
+    <EmbeddedResource Include="web.assets.xls-legacy-B0xE-aOg.js" LogicalName="web/assets/xls-legacy-B0xE-aOg.js" />
+    <EmbeddedResource Include="web.assets.zh-CN-D7L2on4W.js" LogicalName="web/assets/zh-CN-D7L2on4W.js" />
+    <EmbeddedResource Include="web.assets.zh-CN-legacy-DGv5-OsC.js" LogicalName="web/assets/zh-CN-legacy-DGv5-OsC.js" />
+    <EmbeddedResource Include="web.assets.zh-TW-BKjAsqlH.js" LogicalName="web/assets/zh-TW-BKjAsqlH.js" />
+    <EmbeddedResource Include="web.assets.zh-TW-legacy-0YXC1VG9.js" LogicalName="web/assets/zh-TW-legacy-0YXC1VG9.js" />
+    <EmbeddedResource Include="web.assets.zip_read-DZZotFdm.js" LogicalName="web/assets/zip_read-DZZotFdm.js" />
+    <EmbeddedResource Include="web.assets.zip_read-legacy-Cbf-7U4W.js" LogicalName="web/assets/zip_read-legacy-Cbf-7U4W.js" />
+    <EmbeddedResource Include="web.assets.__vite-browser-external-legacy-C9XyZ5Tf.js" LogicalName="web/assets/__vite-browser-external-legacy-C9XyZ5Tf.js" />
+    <EmbeddedResource Include="web.assets.__vite-browser-external-wwA6K3d-.js" LogicalName="web/assets/__vite-browser-external-wwA6K3d-.js" />
+    <EmbeddedResource Include="web.images.android.webp" LogicalName="web/images/android.webp" />
+    <EmbeddedResource Include="web.images.figplayer.webp" LogicalName="web/images/figplayer.webp" />
+    <EmbeddedResource Include="web.images.fileball.webp" LogicalName="web/images/fileball.webp" />
+    <EmbeddedResource Include="web.images.iina.webp" LogicalName="web/images/iina.webp" />
+    <EmbeddedResource Include="web.images.infuse.webp" LogicalName="web/images/infuse.webp" />
+    <EmbeddedResource Include="web.images.iPlay.webp" LogicalName="web/images/iPlay.webp" />
+    <EmbeddedResource Include="web.images.mpv.webp" LogicalName="web/images/mpv.webp" />
+    <EmbeddedResource Include="web.images.mxplayer-pro.webp" LogicalName="web/images/mxplayer-pro.webp" />
+    <EmbeddedResource Include="web.images.mxplayer.webp" LogicalName="web/images/mxplayer.webp" />
+    <EmbeddedResource Include="web.images.nplayer.webp" LogicalName="web/images/nplayer.webp" />
+    <EmbeddedResource Include="web.images.omniplayer.webp" LogicalName="web/images/omniplayer.webp" />
+    <EmbeddedResource Include="web.images.potplayer.webp" LogicalName="web/images/potplayer.webp" />
+    <EmbeddedResource Include="web.images.vivid.webp" LogicalName="web/images/vivid.webp" />
+    <EmbeddedResource Include="web.images.vlc.webp" LogicalName="web/images/vlc.webp" />
+    <EmbeddedResource Include="web.static.manifest.json" LogicalName="web/static/manifest.json" />
+    <EmbeddedResource Include="web.static.epub.js.viewer.html" LogicalName="web/static/epub.js/viewer.html" />
+    <EmbeddedResource Include="web.static.fonts.SourceHanSansCN-Bold.woff2" LogicalName="web/static/fonts/SourceHanSansCN-Bold.woff2" />
+    <EmbeddedResource Include="web.static.fonts.TimesNewRoman.ttf" LogicalName="web/static/fonts/TimesNewRoman.ttf" />
+    <EmbeddedResource Include="web.static.katex.katex.min.css" LogicalName="web/static/katex/katex.min.css" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_AMS-Regular.ttf" LogicalName="web/static/katex/fonts/KaTeX_AMS-Regular.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_AMS-Regular.woff" LogicalName="web/static/katex/fonts/KaTeX_AMS-Regular.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_AMS-Regular.woff2" LogicalName="web/static/katex/fonts/KaTeX_AMS-Regular.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Caligraphic-Bold.ttf" LogicalName="web/static/katex/fonts/KaTeX_Caligraphic-Bold.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Caligraphic-Bold.woff" LogicalName="web/static/katex/fonts/KaTeX_Caligraphic-Bold.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Caligraphic-Bold.woff2" LogicalName="web/static/katex/fonts/KaTeX_Caligraphic-Bold.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Caligraphic-Regular.ttf" LogicalName="web/static/katex/fonts/KaTeX_Caligraphic-Regular.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Caligraphic-Regular.woff" LogicalName="web/static/katex/fonts/KaTeX_Caligraphic-Regular.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Caligraphic-Regular.woff2" LogicalName="web/static/katex/fonts/KaTeX_Caligraphic-Regular.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Fraktur-Bold.ttf" LogicalName="web/static/katex/fonts/KaTeX_Fraktur-Bold.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Fraktur-Bold.woff" LogicalName="web/static/katex/fonts/KaTeX_Fraktur-Bold.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Fraktur-Bold.woff2" LogicalName="web/static/katex/fonts/KaTeX_Fraktur-Bold.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Fraktur-Regular.ttf" LogicalName="web/static/katex/fonts/KaTeX_Fraktur-Regular.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Fraktur-Regular.woff" LogicalName="web/static/katex/fonts/KaTeX_Fraktur-Regular.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Fraktur-Regular.woff2" LogicalName="web/static/katex/fonts/KaTeX_Fraktur-Regular.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Main-Bold.ttf" LogicalName="web/static/katex/fonts/KaTeX_Main-Bold.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Main-Bold.woff" LogicalName="web/static/katex/fonts/KaTeX_Main-Bold.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Main-Bold.woff2" LogicalName="web/static/katex/fonts/KaTeX_Main-Bold.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Main-BoldItalic.ttf" LogicalName="web/static/katex/fonts/KaTeX_Main-BoldItalic.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Main-BoldItalic.woff" LogicalName="web/static/katex/fonts/KaTeX_Main-BoldItalic.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Main-BoldItalic.woff2" LogicalName="web/static/katex/fonts/KaTeX_Main-BoldItalic.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Main-Italic.ttf" LogicalName="web/static/katex/fonts/KaTeX_Main-Italic.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Main-Italic.woff" LogicalName="web/static/katex/fonts/KaTeX_Main-Italic.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Main-Italic.woff2" LogicalName="web/static/katex/fonts/KaTeX_Main-Italic.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Main-Regular.ttf" LogicalName="web/static/katex/fonts/KaTeX_Main-Regular.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Main-Regular.woff" LogicalName="web/static/katex/fonts/KaTeX_Main-Regular.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Main-Regular.woff2" LogicalName="web/static/katex/fonts/KaTeX_Main-Regular.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Math-BoldItalic.ttf" LogicalName="web/static/katex/fonts/KaTeX_Math-BoldItalic.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Math-BoldItalic.woff" LogicalName="web/static/katex/fonts/KaTeX_Math-BoldItalic.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Math-BoldItalic.woff2" LogicalName="web/static/katex/fonts/KaTeX_Math-BoldItalic.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Math-Italic.ttf" LogicalName="web/static/katex/fonts/KaTeX_Math-Italic.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Math-Italic.woff" LogicalName="web/static/katex/fonts/KaTeX_Math-Italic.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Math-Italic.woff2" LogicalName="web/static/katex/fonts/KaTeX_Math-Italic.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_SansSerif-Bold.ttf" LogicalName="web/static/katex/fonts/KaTeX_SansSerif-Bold.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_SansSerif-Bold.woff" LogicalName="web/static/katex/fonts/KaTeX_SansSerif-Bold.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_SansSerif-Bold.woff2" LogicalName="web/static/katex/fonts/KaTeX_SansSerif-Bold.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_SansSerif-Italic.ttf" LogicalName="web/static/katex/fonts/KaTeX_SansSerif-Italic.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_SansSerif-Italic.woff" LogicalName="web/static/katex/fonts/KaTeX_SansSerif-Italic.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_SansSerif-Italic.woff2" LogicalName="web/static/katex/fonts/KaTeX_SansSerif-Italic.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_SansSerif-Regular.ttf" LogicalName="web/static/katex/fonts/KaTeX_SansSerif-Regular.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_SansSerif-Regular.woff" LogicalName="web/static/katex/fonts/KaTeX_SansSerif-Regular.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_SansSerif-Regular.woff2" LogicalName="web/static/katex/fonts/KaTeX_SansSerif-Regular.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Script-Regular.ttf" LogicalName="web/static/katex/fonts/KaTeX_Script-Regular.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Script-Regular.woff" LogicalName="web/static/katex/fonts/KaTeX_Script-Regular.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Script-Regular.woff2" LogicalName="web/static/katex/fonts/KaTeX_Script-Regular.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Size1-Regular.ttf" LogicalName="web/static/katex/fonts/KaTeX_Size1-Regular.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Size1-Regular.woff" LogicalName="web/static/katex/fonts/KaTeX_Size1-Regular.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Size1-Regular.woff2" LogicalName="web/static/katex/fonts/KaTeX_Size1-Regular.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Size2-Regular.ttf" LogicalName="web/static/katex/fonts/KaTeX_Size2-Regular.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Size2-Regular.woff" LogicalName="web/static/katex/fonts/KaTeX_Size2-Regular.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Size2-Regular.woff2" LogicalName="web/static/katex/fonts/KaTeX_Size2-Regular.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Size3-Regular.ttf" LogicalName="web/static/katex/fonts/KaTeX_Size3-Regular.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Size3-Regular.woff" LogicalName="web/static/katex/fonts/KaTeX_Size3-Regular.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Size3-Regular.woff2" LogicalName="web/static/katex/fonts/KaTeX_Size3-Regular.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Size4-Regular.ttf" LogicalName="web/static/katex/fonts/KaTeX_Size4-Regular.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Size4-Regular.woff" LogicalName="web/static/katex/fonts/KaTeX_Size4-Regular.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Size4-Regular.woff2" LogicalName="web/static/katex/fonts/KaTeX_Size4-Regular.woff2" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Typewriter-Regular.ttf" LogicalName="web/static/katex/fonts/KaTeX_Typewriter-Regular.ttf" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Typewriter-Regular.woff" LogicalName="web/static/katex/fonts/KaTeX_Typewriter-Regular.woff" />
+    <EmbeddedResource Include="web.static.katex.fonts.KaTeX_Typewriter-Regular.woff2" LogicalName="web/static/katex/fonts/KaTeX_Typewriter-Regular.woff2" />
+    <EmbeddedResource Include="web.static.libass-wasm.subtitles-octopus-worker.js" LogicalName="web/static/libass-wasm/subtitles-octopus-worker.js" />
+    <EmbeddedResource Include="web.static.libass-wasm.subtitles-octopus-worker.wasm" LogicalName="web/static/libass-wasm/subtitles-octopus-worker.wasm" />
+    <EmbeddedResource Include="web.static.libheif.libheif.js" LogicalName="web/static/libheif/libheif.js" />
+    <EmbeddedResource Include="web.static.libheif.libheif.wasm" LogicalName="web/static/libheif/libheif.wasm" />
+    <EmbeddedResource Include="web.static.mermaid.mermaid.min.js" LogicalName="web/static/mermaid/mermaid.min.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.abap-D-t0cyap.js" LogicalName="web/static/monaco-editor/vs/abap-D-t0cyap.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.apex-CcIm7xu6.js" LogicalName="web/static/monaco-editor/vs/apex-CcIm7xu6.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.azcli-BA0tQDCg.js" LogicalName="web/static/monaco-editor/vs/azcli-BA0tQDCg.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.bat-C397hTD6.js" LogicalName="web/static/monaco-editor/vs/bat-C397hTD6.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.bicep-DF5aW17k.js" LogicalName="web/static/monaco-editor/vs/bicep-DF5aW17k.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.cameligo-plsz8qhj.js" LogicalName="web/static/monaco-editor/vs/cameligo-plsz8qhj.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.clojure-Y2auQMzK.js" LogicalName="web/static/monaco-editor/vs/clojure-Y2auQMzK.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.coffee-Bu45yuWE.js" LogicalName="web/static/monaco-editor/vs/coffee-Bu45yuWE.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.cpp-CkKPQIni.js" LogicalName="web/static/monaco-editor/vs/cpp-CkKPQIni.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.csharp-CX28MZyh.js" LogicalName="web/static/monaco-editor/vs/csharp-CX28MZyh.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.csp-D8uWnyxW.js" LogicalName="web/static/monaco-editor/vs/csp-D8uWnyxW.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.css-CaeNmE3S.js" LogicalName="web/static/monaco-editor/vs/css-CaeNmE3S.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.css.worker-BInK4lsP.js" LogicalName="web/static/monaco-editor/vs/css.worker-BInK4lsP.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.cssMode-eIUIN_ru.js" LogicalName="web/static/monaco-editor/vs/cssMode-eIUIN_ru.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.cypher-DVThT8BS.js" LogicalName="web/static/monaco-editor/vs/cypher-DVThT8BS.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.dart-CmGfCvrO.js" LogicalName="web/static/monaco-editor/vs/dart-CmGfCvrO.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.dockerfile-CZqqYdch.js" LogicalName="web/static/monaco-editor/vs/dockerfile-CZqqYdch.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.ecl-30fUercY.js" LogicalName="web/static/monaco-editor/vs/ecl-30fUercY.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.editor-BdtEMBbM.js" LogicalName="web/static/monaco-editor/vs/editor-BdtEMBbM.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.editor.js" LogicalName="web/static/monaco-editor/vs/editor.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.editorWorkerHost-B_VpI68A.js" LogicalName="web/static/monaco-editor/vs/editorWorkerHost-B_VpI68A.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.elixir-xjPaIfzF.js" LogicalName="web/static/monaco-editor/vs/elixir-xjPaIfzF.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.flow9-DqtmStfK.js" LogicalName="web/static/monaco-editor/vs/flow9-DqtmStfK.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.freemarker2-B-FhRNBn.js" LogicalName="web/static/monaco-editor/vs/freemarker2-B-FhRNBn.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.fsharp-BOMdg4U1.js" LogicalName="web/static/monaco-editor/vs/fsharp-BOMdg4U1.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.go-D_hbi-Jt.js" LogicalName="web/static/monaco-editor/vs/go-D_hbi-Jt.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.graphql-CKUU4kLG.js" LogicalName="web/static/monaco-editor/vs/graphql-CKUU4kLG.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.handlebars-BJBfNnbX.js" LogicalName="web/static/monaco-editor/vs/handlebars-BJBfNnbX.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.hcl-DTaboeZW.js" LogicalName="web/static/monaco-editor/vs/hcl-DTaboeZW.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.html-BTio3wpy.js" LogicalName="web/static/monaco-editor/vs/html-BTio3wpy.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.html.worker-C1TNvQ72.js" LogicalName="web/static/monaco-editor/vs/html.worker-C1TNvQ72.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.htmlMode-aw5QYZo7.js" LogicalName="web/static/monaco-editor/vs/htmlMode-aw5QYZo7.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.index-049xrXrp.js" LogicalName="web/static/monaco-editor/vs/index-049xrXrp.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.index-DZH_zysX.js" LogicalName="web/static/monaco-editor/vs/index-DZH_zysX.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.index.js" LogicalName="web/static/monaco-editor/vs/index.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.ini-CsNwO04R.js" LogicalName="web/static/monaco-editor/vs/ini-CsNwO04R.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.initialize-CAIC7-3s.js" LogicalName="web/static/monaco-editor/vs/initialize-CAIC7-3s.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.java-CI4ZMsH9.js" LogicalName="web/static/monaco-editor/vs/java-CI4ZMsH9.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.javascript-B_IYblwB.js" LogicalName="web/static/monaco-editor/vs/javascript-B_IYblwB.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.json.worker-Bp7U0-9w.js" LogicalName="web/static/monaco-editor/vs/json.worker-Bp7U0-9w.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.jsonMode-w7Q_ZLTt.js" LogicalName="web/static/monaco-editor/vs/jsonMode-w7Q_ZLTt.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.julia-BwzEvaQw.js" LogicalName="web/static/monaco-editor/vs/julia-BwzEvaQw.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.kotlin-IUYPiTV8.js" LogicalName="web/static/monaco-editor/vs/kotlin-IUYPiTV8.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.less-C0eDYdqa.js" LogicalName="web/static/monaco-editor/vs/less-C0eDYdqa.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.lexon-iON-Kj97.js" LogicalName="web/static/monaco-editor/vs/lexon-iON-Kj97.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.liquid-CXh4HpyA.js" LogicalName="web/static/monaco-editor/vs/liquid-CXh4HpyA.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.loader.js" LogicalName="web/static/monaco-editor/vs/loader.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.lspLanguageFeatures-Cog3rVVE.js" LogicalName="web/static/monaco-editor/vs/lspLanguageFeatures-Cog3rVVE.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.lua-DtygF91M.js" LogicalName="web/static/monaco-editor/vs/lua-DtygF91M.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.m3-CsR4AuFi.js" LogicalName="web/static/monaco-editor/vs/m3-CsR4AuFi.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.main-BEx-Fmlo.js" LogicalName="web/static/monaco-editor/vs/main-BEx-Fmlo.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.main-DsK8pnKg.js" LogicalName="web/static/monaco-editor/vs/main-DsK8pnKg.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.markdown-C_rD0bIw.js" LogicalName="web/static/monaco-editor/vs/markdown-C_rD0bIw.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.mdx-BcFcCtz9.js" LogicalName="web/static/monaco-editor/vs/mdx-BcFcCtz9.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.mips-CiYP61RB.js" LogicalName="web/static/monaco-editor/vs/mips-CiYP61RB.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.monaco.contribution-BuX2NvO2.js" LogicalName="web/static/monaco-editor/vs/monaco.contribution-BuX2NvO2.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.monaco.contribution-C7tY_xnl.js" LogicalName="web/static/monaco-editor/vs/monaco.contribution-C7tY_xnl.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.monaco.contribution-CY2lwFI8.js" LogicalName="web/static/monaco-editor/vs/monaco.contribution-CY2lwFI8.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.monaco.contribution-D1-wBxcq.js" LogicalName="web/static/monaco-editor/vs/monaco.contribution-D1-wBxcq.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.msdax-C38-sJlp.js" LogicalName="web/static/monaco-editor/vs/msdax-C38-sJlp.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.mysql-CdtbpvbG.js" LogicalName="web/static/monaco-editor/vs/mysql-CdtbpvbG.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.messages-loader.js" LogicalName="web/static/monaco-editor/vs/nls.messages-loader.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.objective-c-CntZFaHX.js" LogicalName="web/static/monaco-editor/vs/objective-c-CntZFaHX.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.pascal-r6kuqfl_.js" LogicalName="web/static/monaco-editor/vs/pascal-r6kuqfl_.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.pascaligo-BiXoTmXh.js" LogicalName="web/static/monaco-editor/vs/pascaligo-BiXoTmXh.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.perl-DABw_TcH.js" LogicalName="web/static/monaco-editor/vs/perl-DABw_TcH.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.pgsql-me_jFXeX.js" LogicalName="web/static/monaco-editor/vs/pgsql-me_jFXeX.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.php-D_kh-9LK.js" LogicalName="web/static/monaco-editor/vs/php-D_kh-9LK.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.pla-VfZjczW0.js" LogicalName="web/static/monaco-editor/vs/pla-VfZjczW0.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.postiats-BBSzz8Pk.js" LogicalName="web/static/monaco-editor/vs/postiats-BBSzz8Pk.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.powerquery-Dt-g_2cc.js" LogicalName="web/static/monaco-editor/vs/powerquery-Dt-g_2cc.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.powershell-B-7ap1zc.js" LogicalName="web/static/monaco-editor/vs/powershell-B-7ap1zc.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.protobuf-BmtuEB1A.js" LogicalName="web/static/monaco-editor/vs/protobuf-BmtuEB1A.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.pug-BRpRNeEb.js" LogicalName="web/static/monaco-editor/vs/pug-BRpRNeEb.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.python-CasA8BlK.js" LogicalName="web/static/monaco-editor/vs/python-CasA8BlK.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.qsharp-BzsFaUU9.js" LogicalName="web/static/monaco-editor/vs/qsharp-BzsFaUU9.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.r-f8dDdrp4.js" LogicalName="web/static/monaco-editor/vs/r-f8dDdrp4.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.razor-IGOwKAHu.js" LogicalName="web/static/monaco-editor/vs/razor-IGOwKAHu.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.redis-fvZQY4PI.js" LogicalName="web/static/monaco-editor/vs/redis-fvZQY4PI.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.redshift-45Et0LQi.js" LogicalName="web/static/monaco-editor/vs/redshift-45Et0LQi.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.restructuredtext-C7UUFKFD.js" LogicalName="web/static/monaco-editor/vs/restructuredtext-C7UUFKFD.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.ruby-CZO8zYTz.js" LogicalName="web/static/monaco-editor/vs/ruby-CZO8zYTz.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.rust-Bfetafyc.js" LogicalName="web/static/monaco-editor/vs/rust-Bfetafyc.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.sb-3GYllVck.js" LogicalName="web/static/monaco-editor/vs/sb-3GYllVck.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.scala-foMgrKo1.js" LogicalName="web/static/monaco-editor/vs/scala-foMgrKo1.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.scheme-CHdMtr7p.js" LogicalName="web/static/monaco-editor/vs/scheme-CHdMtr7p.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.scss-C1cmLt9V.js" LogicalName="web/static/monaco-editor/vs/scss-C1cmLt9V.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.shell-ClXCKCEW.js" LogicalName="web/static/monaco-editor/vs/shell-ClXCKCEW.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.solidity-MZ6ExpPy.js" LogicalName="web/static/monaco-editor/vs/solidity-MZ6ExpPy.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.sophia-DWkuSsPQ.js" LogicalName="web/static/monaco-editor/vs/sophia-DWkuSsPQ.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.sparql-AUGFYSyk.js" LogicalName="web/static/monaco-editor/vs/sparql-AUGFYSyk.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.sql-32GpJSV2.js" LogicalName="web/static/monaco-editor/vs/sql-32GpJSV2.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.st-CuDFIVZ_.js" LogicalName="web/static/monaco-editor/vs/st-CuDFIVZ_.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.swift-t-PfMj7W.js" LogicalName="web/static/monaco-editor/vs/swift-t-PfMj7W.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.systemverilog-Ch4vA8Yt.js" LogicalName="web/static/monaco-editor/vs/systemverilog-Ch4vA8Yt.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.tcl-D74tq1nH.js" LogicalName="web/static/monaco-editor/vs/tcl-D74tq1nH.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.toggleHighContrast-DuqAmExZ.js" LogicalName="web/static/monaco-editor/vs/toggleHighContrast-DuqAmExZ.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.ts.worker-BLYAhMkX.js" LogicalName="web/static/monaco-editor/vs/ts.worker-BLYAhMkX.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.tsMode-DB1GiNun.js" LogicalName="web/static/monaco-editor/vs/tsMode-DB1GiNun.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.twig-C6taOxMV.js" LogicalName="web/static/monaco-editor/vs/twig-C6taOxMV.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.typescript-BTLNeq8B.js" LogicalName="web/static/monaco-editor/vs/typescript-BTLNeq8B.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.typespec-8OfoLt6R.js" LogicalName="web/static/monaco-editor/vs/typespec-8OfoLt6R.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.vb-Dyb2648j.js" LogicalName="web/static/monaco-editor/vs/vb-Dyb2648j.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.wgsl-BhLXMOR0.js" LogicalName="web/static/monaco-editor/vs/wgsl-BhLXMOR0.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.workers-BeMslOxK.js" LogicalName="web/static/monaco-editor/vs/workers-BeMslOxK.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.xml-DHCggo_L.js" LogicalName="web/static/monaco-editor/vs/xml-DHCggo_L.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.yaml-C-RIivnc.js" LogicalName="web/static/monaco-editor/vs/yaml-C-RIivnc.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.assets.css.worker-BpD9FCKP.js" LogicalName="web/static/monaco-editor/vs/assets/css.worker-BpD9FCKP.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.assets.editor.worker-_vAIFJDs.js" LogicalName="web/static/monaco-editor/vs/assets/editor.worker-_vAIFJDs.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.assets.editorWebWorkerMain-DEgFqX2K.js" LogicalName="web/static/monaco-editor/vs/assets/editorWebWorkerMain-DEgFqX2K.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.assets.html.worker-CLuInTTy.js" LogicalName="web/static/monaco-editor/vs/assets/html.worker-CLuInTTy.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.assets.json.worker-Csf_TLih.js" LogicalName="web/static/monaco-editor/vs/assets/json.worker-Csf_TLih.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.assets.ts.worker-g3pjEjl4.js" LogicalName="web/static/monaco-editor/vs/assets/ts.worker-g3pjEjl4.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.basic-languages.monaco.contribution.js" LogicalName="web/static/monaco-editor/vs/basic-languages/monaco.contribution.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.editor.editor.main.css" LogicalName="web/static/monaco-editor/vs/editor/editor.main.css" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.editor.editor.main.js" LogicalName="web/static/monaco-editor/vs/editor/editor.main.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.editor.editor.worker.js" LogicalName="web/static/monaco-editor/vs/editor/editor.worker.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.language.css.css.worker.js" LogicalName="web/static/monaco-editor/vs/language/css/css.worker.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.language.css.monaco.contribution.js" LogicalName="web/static/monaco-editor/vs/language/css/monaco.contribution.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.language.html.html.worker.js" LogicalName="web/static/monaco-editor/vs/language/html/html.worker.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.language.html.monaco.contribution.js" LogicalName="web/static/monaco-editor/vs/language/html/monaco.contribution.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.language.json.json.worker.js" LogicalName="web/static/monaco-editor/vs/language/json/json.worker.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.language.json.monaco.contribution.js" LogicalName="web/static/monaco-editor/vs/language/json/monaco.contribution.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.language.typescript.monaco.contribution.js" LogicalName="web/static/monaco-editor/vs/language/typescript/monaco.contribution.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.language.typescript.ts.worker.js" LogicalName="web/static/monaco-editor/vs/language/typescript/ts.worker.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.cs.d.ts" LogicalName="web/static/monaco-editor/vs/nls/lang/cs.d.ts" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.cs.js" LogicalName="web/static/monaco-editor/vs/nls/lang/cs.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.de.d.ts" LogicalName="web/static/monaco-editor/vs/nls/lang/de.d.ts" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.de.js" LogicalName="web/static/monaco-editor/vs/nls/lang/de.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.es.d.ts" LogicalName="web/static/monaco-editor/vs/nls/lang/es.d.ts" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.es.js" LogicalName="web/static/monaco-editor/vs/nls/lang/es.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.fr.d.ts" LogicalName="web/static/monaco-editor/vs/nls/lang/fr.d.ts" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.fr.js" LogicalName="web/static/monaco-editor/vs/nls/lang/fr.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.it.d.ts" LogicalName="web/static/monaco-editor/vs/nls/lang/it.d.ts" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.it.js" LogicalName="web/static/monaco-editor/vs/nls/lang/it.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.ja.d.ts" LogicalName="web/static/monaco-editor/vs/nls/lang/ja.d.ts" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.ja.js" LogicalName="web/static/monaco-editor/vs/nls/lang/ja.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.ko.d.ts" LogicalName="web/static/monaco-editor/vs/nls/lang/ko.d.ts" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.ko.js" LogicalName="web/static/monaco-editor/vs/nls/lang/ko.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.pl.d.ts" LogicalName="web/static/monaco-editor/vs/nls/lang/pl.d.ts" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.pl.js" LogicalName="web/static/monaco-editor/vs/nls/lang/pl.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.pt-br.d.ts" LogicalName="web/static/monaco-editor/vs/nls/lang/pt-br.d.ts" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.pt-br.js" LogicalName="web/static/monaco-editor/vs/nls/lang/pt-br.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.ru.d.ts" LogicalName="web/static/monaco-editor/vs/nls/lang/ru.d.ts" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.ru.js" LogicalName="web/static/monaco-editor/vs/nls/lang/ru.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.tr.d.ts" LogicalName="web/static/monaco-editor/vs/nls/lang/tr.d.ts" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.tr.js" LogicalName="web/static/monaco-editor/vs/nls/lang/tr.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.zh-cn.d.ts" LogicalName="web/static/monaco-editor/vs/nls/lang/zh-cn.d.ts" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.zh-cn.js" LogicalName="web/static/monaco-editor/vs/nls/lang/zh-cn.js" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.zh-tw.d.ts" LogicalName="web/static/monaco-editor/vs/nls/lang/zh-tw.d.ts" />
+    <EmbeddedResource Include="web.static.monaco-editor.vs.nls.lang.zh-tw.js" LogicalName="web/static/monaco-editor/vs/nls/lang/zh-tw.js" />
+    <EmbeddedResource Include="web.streamer.mitm.html" LogicalName="web/streamer/mitm.html" />
+    <EmbeddedResource Include="web.streamer.sw.js" LogicalName="web/streamer/sw.js" />
+    <ApplicationDefinition Remove="AListHelper\App.xaml" />
+    <ApplicationDefinition Include="AListHelper\App.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="app.xaml" />
+    <Page Remove="theme\theme.xaml" />
+    <Page Include="theme\theme.xaml" Generator="MSBuild:Compile" SubType="Designer" LogicalName="theme/theme.xaml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Data.Sqlite">
+      <HintPath>..\..\..\..\Downloads\AListHelper-Windows-Mac规则版\Microsoft.Data.Sqlite.dll</HintPath>
+    </Reference>
+    <Reference Include="SQLitePCLRaw.core">
+      <HintPath>..\..\..\..\Downloads\AListHelper-Windows-Mac规则版\SQLitePCLRaw.core.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
